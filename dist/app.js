@@ -1,202 +1,27 @@
 const WHATSAPP_NUMBER = '5491168259465';
 const OFFERS_FOLDER = 'assets/offers-20261130';
-const PRODUCTS = [
-  ["154","Masticable Misky x 800 g (Surtidos)","Golosinas",6990,"Bolsa x 800 g","misky_2.jpg"],
-  ["175","Jugo Rinde Dos","Bebidas",5400,"Display x 10 · C/U $540","RINDE 2 JUGOS OK_2.jpg"],
-  ["oferta-chupetin-boca-river","Chupetín Lheritier Boca y River x 24 un","Golosinas",3792,"Bolsa x 24 · 432 g ($158 c/u)","RIVERYBOCA_2.jpg"],
-  ["oferta-saladix-estuches","Saladix Estuche 6 un x 100 g","Galletitas",10800,"Pack x 6 · $1.800 c/u","SALADIX ESTUCHES_2.jpg"],
-  ["oferta-yerba-verdeflor","Yerba Verdeflor x 500 g","Almacén",1890,"C/U · 500 g","yerba verdeflor_2.jpg"],
-  ["oferta-yummy-rollos","Yummy Rollo Surtido x 12 un (Billiken)","Golosinas",5500,"Caja x 12 · 12 g c/u ($458,33 c/u)","YUMMY ROLLOS_2.jpg"],
-  ["oferta-yerba-don-arregui","Yerba Don Arregui x 500 g","Almacén",18300,"Pack x 12 · $1.525 c/u","don arregui_2.jpg"],
-  ["oferta-full-mani","Georgalos Full Maní 15 un x 30 g","Golosinas",12000,"Display x 15 · $800 c/u (Ant. $14.900)","FULL MANI_2.jpg"],
-  ["oferta-alfajor-jorgelin","Alfajor Jorgelín x 85 g","Alfajores",1299,"C/U · 85 g","jorgelin alfajores_2.jpg"],
-  ["oferta-misky-rollo","Misky Rollo Surtido x 12 un","Golosinas",4920,"Caja x 12 · 420 g neto ($410 c/u)","MISKY ROLLO_2.jpg"],
-  ["oferta-mediatarde-sandwich","Mediatarde Sandwich Tripack (Lia)","Galletitas",25440,"Caja x 16 · 321 g ($1.590 c/u)","MEDIATARDESAN_2.jpg"],
-  ["oferta-pan-dulce-donsatur-frutas","Pan Dulce Don Satur c/Frutas x 400 g","Galletitas",22140,"Caja x 6 · $3.690 c/u","Oferta navideña de pan dulce Don Satur_2.png"],
-  ["oferta-pan-dulce-donsatur-chips","Pan Dulce Don Satur c/Chips x 400 g","Galletitas",22740,"Caja x 6 · $3.790 c/u","Pan Dulce Don Satur con Chips_2.png"],
-  ["oferta-budin-pozo","Pozo Budín x 170 g","Galletitas",1150,"C/U · Caja x 20 ($23.000)","POZO BUDINES X 170G PRECIO N_2.jpg"],
-  ["oferta-mantecol-1","Mantecol x 111 g","Golosinas",2590,"C/U · 111 g","Promoción navideña de Mantecol con luces cálidas_2.png"],
-  ["oferta-mantecol-2","Mantecol Clásico (41 g / 64 g)","Golosinas",0,"12 un x 41 g / 9 un x 64 g","Promoción navideña de Mantecol con regalos_2.png"],
-  ["157","Pan Dulce Fantoche c/Chips 400 g","Galletitas",31920,"Caja x 8 · $3.990 c/u","063_Fantoche_cod_157_2.png"],
-  ["oferta-nevares-budin","Nevares Budín Fantasía x 160 g","Galletitas",14700,"Caja x 10 · $1.470 c/u","159_2.jpg"],
-  ["oferta-alfajor-jorgito","Alfajor Jorgito x 55 g","Alfajores",970,"C/U · Blanco 50 g / Negro 55 g","jorgito alfajor_2.jpg"],
-  ["oferta-mediatarde","Mediatarde Clásica x 3 Tripack (Lia)","Galletitas",21350,"Caja x 14 · 315 g ($1.525 c/u)","MEDIATARDE_2.jpg"],
-  ["oferta-billiken-masticables","Caramelos Masticables Billiken x 700 g","Golosinas",5200,"Bolsa x 700 g","165_2.jpg"],
-  ["oferta-tosti-arroz","Tosti Galleta de Arroz x 110 g","Almacén",11280,"Pack x 12 · $940 c/u","166_2.jpg"],
-  ["85","Tosti Tostadas Clásicas 200 g","Almacén",12960,"Caja x 12 · $1.080 c/u","167_2.jpg"],
-  ["oferta-cilo-lenguitas","Cilo Galletita Lengüitas x 400 g","Galletitas",1540,"C/U · Caja x 12 ($18.480)","170_2.jpg"],
-  ["oferta-cilo-300","Cilo Galletita x 300 g","Galletitas",1540,"C/U · Caja x 12 ($18.480)","171_2.jpg"],
-  ["oferta-billiken-rollo","Billiken Rollo Surtido x 12 un","Golosinas",4920,"Display x 12 · 12 un x 25 g ($410 c/u)","BILLIKEN ROLLO.jpg"],
-  ["oferta-bon-mase","Bon Mase Pionono Tradicional x 200 g","Galletitas",1990,"C/U · 200 g","BON MASE_2.jpg"],
-  ["oferta-chupetin-evolution","Chupetín Mister Pops Evolution x 24 un (Arcor)","Golosinas",4900,"Bolsa x 24 · 432 g","CHUPETINEVOLUTION_2.jpg"],
-  ["150","Ring Pop x 24 unidades","Golosinas",6720,"Display x 24 · $280 c/u","162_2.jpg"],
-  ["100","Tocoñato Pepas (200 g / 400 g)","Galletitas",0,"Caja x 24 (200 g) / Caja x 12 (400 g)","163_2.jpg"],
-  ["3","Monedas de Chocolate Bel x 100 un","Golosinas",14200,"Estuche x 100 · 370 g ($142 c/u)","075_Bel_cod_3_2.png"],
-  ["oferta-mafaldas","Mafalda Bandeja x 150 g","Galletitas",960,"C/U · Caja x 18 ($17.280)","085_MAFALDAS_2.png"],
-  ["oferta-turimar-chips","Turimar Galleta c/Chips x 150 g","Galletitas",980,"C/U · Caja x 36 ($35.280)","092_TURIMAR_2.jpg"],
-  ["oferta-quesera","Queso Rallado La Quesera 20 un x 40 g","Almacén",13900,"Caja x 20 · $695 c/u","096_QUESERA_2.jpg"],
-  ["oferta-puloil","Jabón Puloil x 150 g (en pan)","Hogar",590,"C/U · 150 g","099_puloil_2.jpg"],
-  ["oferta-zupay","Zupay Oblea x 100 g","Galletitas",599,"C/U · 100 g","160_2.jpg"],
-  ["oferta-pelotitas","Chupetín Lheritier Pelotitas x 50 un","Golosinas",2600,"Bolsa x 50 · 450 g","161_2.jpg"],
-  ["86","Estrellitas Frutales x 100 un (Open Candy)","Golosinas",4900,"Display x 100 · 230 g ($49 c/u)","070_Open_Candy_cod_86_2.png"],
-  ["oferta-bel-bombones","Bel Bombones Surtidos x 450 g","Golosinas",5900,"Bolsa x 450 g","074_bel_2.jpg"],
-  ["67","TNT Sour Blocks Cubos Ácidos x 250 g (Riclan)","Golosinas",2800,"Bolsa x 250 g","050_Rican_cod_67.png"],
-  ["8","Rompe Muelas x 50 unidades","Golosinas",4800,"Display x 50 · 550 g ($96 c/u)","053_Rompe_Muelas_cod_8.png"],
-  ["131","Turimar Surtidas x 170 g","Galletitas",890,"C/U · Caja x 36 ($32.040)","058_Turimar_cod_131.png"],
-  ["oferta-fierita-chicle","Fierita Chicle x 100 un (Open Candy)","Golosinas",3500,"Display x 100 · 300 g ($35 c/u)","065_FIERITA X 100.jpg"],
-  ["oferta-fierita-relleno","Fierita Chicle Relleno x 50 un (Open Candy)","Golosinas",3300,"Display x 50 · 260 g ($66 c/u)","066_RELLENOS FIERITAS.jpg"],
-  ["oferta-pinballs","Open Candy Pinballs Masticable x 200 un","Golosinas",4800,"Bolsa x 200","067_pinballs masticable.jpg"],
-  ["oferta-maestros-chicle","Fierita Chicle Relleno Maestros del Terror x 50 un","Golosinas",3300,"Display x 50 · 260 g ($66 c/u)","069_FIERITA MAESTROS DEL TERROR X 50 UN.jpg"],
-  ["oferta-fierita-tatto","Fierita Chupetín Tattoo x 50 un (Open Candy)","Golosinas",6800,"Display x 50 · 600 g ($136 c/u)","070_MAESTROS DEL TERRROR.jpg"],
-  ["012","Cubanitos Oblita Marroc x 48 unidades","Golosinas",4100,"Display x 48 · 264 g neto ($85,42 c/u)","043_Oblita_cod_012.png"],
-  ["33","Masticable Frutomila Relleno x 500 g (Peccin)","Golosinas",4800,"Bolsa x 500 g · Sortida","045_Peccin_cod_33.png"],
-  ["oferta-misky-gomitas-1kg-2","Misky Gomitas x 1 kg","Golosinas",9900,"Bolsa x 1 kg","007_Arcor_cod_158.png"],
-  ["80","Bull Dog Pastillas x 12 un","Golosinas",4680,"Display x 12 · 30 g c/u ($390 c/u)","013_Billiken_cod_80.png"],
-  ["oferta-yummy-croack-2","Yummy Croack XL Aireado 20 g x 24 un","Golosinas",6912,"Display x 24 · 480 g neto ($288 c/u)","023_Billiken_cod_174.png"],
-  ["115","Espirales Búho Repelente Mosquitos (7 hs)","Hogar",0,"Caja x 12 (150 g) / Paquete x 4 (50 g)","024_Buho_cod_115.jpg"],
-  ["140","Encendedores Fuegolandia x 25 un","Hogar",5200,"Exhibidor x 25 · $208 c/u","030_Fuegolandia_cod_140.png"],
-  ["130","Glin's Galletitas Rellenas Frutilla x 200 g","Galletitas",1590,"Paquete x 200 g","033_Glin_s_cod_130.png"],
-  ["170","Mayonesa Natura","Almacén",13500,"Caja x 20 · 125 cm³ ($675 c/u)","039_Natura_cod_170.jpg"],
-  ["011","Cubanitos Oblita Nougat x 48 unidades","Golosinas",4100,"Display x 48 · 264 g neto ($85,42 c/u)","042_Oblita_cod_011.jpg"],
-  ["oferta-saladix","Saladix Tira x 6 un (40 g)","Galletitas",4900,"Tira x 6 · $816,66 c/u","003_SALADIX.jpg"],
-  ["107","Misky Gomas x 500 g - Dientitos","Golosinas",5000,"C/U · Caja x 12 ($60.000)","004_Arcor_cod_107.jpg"],
-  ["17","Alteza Chocolate Taza x 90 g","Almacén",1990,"C/U · 90 g","001_Alteza_cod_17.jpg"],
-  ["129","Caramelos Arcor","Golosinas",0,"Menta Cristal 810 g / Miel & Menta 335 g","002_Arcor_cod_129.png"]
-].map(([id,name,category,price,unit,file])=>({id,code:id.startsWith('oferta-')?'—':id,name,category,price,unit,image:`${OFFERS_FOLDER}/${encodeURIComponent(file)}`}));
+const PRODUCTS = (window.WEEKLY_OFFERS_20261130 || []).map(p => ({
+  ...p,
+  code: p.code || (String(p.id || '').startsWith('oferta-') ? '—' : p.id),
+  price: Number(p.price) || 0,
+  variants: (p.variants || []).map(v =>
+    typeof v === 'string'
+      ? { name: v, price: 0 }
+      : Array.isArray(v)
+      ? { name: v[0], price: Number(v[1]) || 0 }
+      : {
+          name: v.name,
+          price: Number(v.price) || 0,
+          inStock: v.inStock,
+          presentation: v.presentation,
+          saleUnit: v.saleUnit,
+          code: v.code,
+          image: v.image,
+          imageCrop: v.imageCrop || v.crop
+        }
+  )
+}));
 
-const VARIANTS = {
-  "175":[
-    {name:"Naranja-Banana · Display x 10 ($540 c/u)",price:5400},
-    {name:"Naranja-Durazno · Display x 10 ($540 c/u)",price:5400},
-    {name:"Frutilla · Display x 10 ($540 c/u)",price:5400},
-    {name:"Ananá · Display x 10 ($540 c/u)",price:5400},
-    {name:"Pomelo Rosado · Display x 10 ($540 c/u)",price:5400},
-    {name:"Mix Frutal · Display x 10 ($540 c/u)",price:5400},
-    {name:"Limón · Display x 10 ($540 c/u)",price:5400},
-    {name:"Durazno · Display x 10 ($540 c/u)",price:5400},
-    {name:"Naranja · Display x 10 ($540 c/u)",price:5400},
-    {name:"Naranja/Mango · Display x 10 ($540 c/u)",price:5400,inStock:false},
-    {name:"Manzana · Display x 10 ($540 c/u)",price:5400,inStock:false},
-    {name:"Pera · Display x 10 ($540 c/u)",price:5400,inStock:false}
-  ],
-  "oferta-chupetin-boca-river":[
-    ["Boca · Bolsa x 24 · 432 g ($158 c/u)",3792],
-    ["River · Bolsa x 24 · 432 g ($158 c/u)",3792]
-  ],
-  "oferta-saladix-estuches":[
-    ["Pizza · Pack x 6 · 100 g ($1.800 c/u)",10800],
-    ["Jamón · Pack x 6 · 100 g ($1.800 c/u)",10800],
-    ["Calabresa · Pack x 6 · 100 g ($1.800 c/u)",10800],
-    ["Cheddar (90 g) · Pack x 6 ($1.800 c/u)",10800]
-  ],
-  "oferta-yerba-verdeflor":[
-    ["Naranja · 500 g",1890],
-    ["Manzanilla · 500 g",1890],
-    ["Boldo · 500 g",1890]
-  ],
-  "oferta-yerba-don-arregui":[
-    ["Cedrón · Pack x 12 · 500 g ($1.525 c/u)",18300],
-    ["Burrito · Pack x 12 · 500 g ($1.525 c/u)",18300],
-    ["Menta · Pack x 12 · 500 g ($1.525 c/u)",18300],
-    ["Té Verde y Burrito · Pack x 12 · 500 g ($1.525 c/u)",18300]
-  ],
-  "oferta-alfajor-jorgelin":[
-    ["Blanco · 85 g",1299],
-    ["Negro · 85 g",1299]
-  ],
-  "oferta-budin-pozo":[
-    ["Vainilla · 170 g (Caja x 20 = $23.000)",1150],
-    ["Marmolado · 170 g (Caja x 20 = $23.000)",1150],
-    ["Frutas · 170 g (Caja x 20 = $23.000)",1150],
-    ["c/Chips · 170 g (Caja x 20 = $23.000)",1150],
-    ["Relleno Dulce de Leche · 170 g (Caja x 20 = $23.000)",1150],
-    ["Vainilla Relleno Chocolate · 170 g (Caja x 20 = $23.000)",1150]
-  ],
-  "oferta-mantecol-2":[
-    ["12 un x 41 g ($1.260 c/u)",15120],
-    ["9 un x 64 g ($1.480 c/u)",13320]
-  ],
-  "oferta-nevares-budin":[
-    ["Chocolate · Caja x 10 · 160 g ($1.470 c/u)",14700],
-    ["Limón · Caja x 10 · 160 g ($1.470 c/u)",14700]
-  ],
-  "oferta-alfajor-jorgito":[
-    ["Blanco · 50 g",970],
-    ["Negro · 55 g",970]
-  ],
-  "oferta-billiken-masticables":[
-    ["Dropsy Selva Masticable · Bolsa x 700 g",5200],
-    ["Bull Dog Masticable · Bolsa x 700 g",5200]
-  ],
-  "oferta-cilo-300":[
-    ["c/Chips · 300 g (Caja x 12 = $18.480)",1540],
-    ["Topings · 300 g (Caja x 12 = $18.480)",1540]
-  ],
-  "100":[
-    ["200 g · Caja x 24 ($660 c/u · Caja = $15.840)",15840],
-    ["400 g · Caja x 12 ($1.140 c/u)",13680]
-  ],
-  "oferta-mafaldas":[
-    ["Triángulo (Hojaldre) · 150 g (Caja x 18 = $17.280)",960],
-    ["Larguitas (Hojaldre) · 150 g (Caja x 18 = $17.280)",960]
-  ],
-  "oferta-zupay":[
-    ["Frutilla · 100 g",599],
-    ["Chocolate · 100 g",599],
-    ["Vainilla · 100 g",599]
-  ],
-  "oferta-pelotitas":[
-    ["Frutal · Bolsa x 50 · 450 g",2600],
-    ["Dulce de Leche · Bolsa x 50 · 450 g",2600]
-  ],
-  "oferta-fierita-chicle":[
-    ["Menta · Display x 100 · 300 g ($35 c/u)",3500],
-    ["Uva · Display x 100 · 300 g ($35 c/u)",3500],
-    ["Banana · Display x 100 · 300 g ($35 c/u)",3500],
-    ["Tutti Frutti · Display x 100 · 300 g ($35 c/u)",3500],
-    ["Frutilla · Display x 100 · 300 g ($35 c/u)",3500]
-  ],
-  "oferta-fierita-relleno":[
-    ["Menta · Display x 50 · 260 g ($66 c/u)",3300],
-    ["Frutilla · Display x 50 · 260 g ($66 c/u)",3300],
-    ["Tutti Frutti · Display x 50 · 260 g ($66 c/u)",3300]
-  ],
-  "oferta-maestros-chicle":[
-    ["Arándano · Display x 50 · 260 g ($66 c/u)",3300],
-    ["Frutilla · Display x 50 · 260 g ($66 c/u)",3300],
-    ["Mandarina · Display x 50 · 260 g ($66 c/u)",3300]
-  ],
-  "oferta-fierita-tatto":[
-    ["Maestros del Terror (Multifruta) · Display x 50 ($136 c/u)",6800],
-    ["Frutilla · Display x 50 ($136 c/u)",6800]
-  ],
-  "oferta-misky-gomitas-1kg-2":[
-    ["Eucalipto · Bolsa x 1 kg",9900],
-    ["Fantasía · Bolsa x 1 kg",9900],
-    ["Jelly Roll · Bolsa x 1 kg",9900]
-  ],
-  "80":[
-    ["Tutti · Display x 12 · 30 g ($390 c/u)",4680],
-    ["Uva/Mandarina · Display x 12 · 30 g ($390 c/u)",4680],
-    ["Uva · Display x 12 · 30 g ($390 c/u)",4680],
-    ["Tutti/Limón · Display x 12 · 30 g ($390 c/u)",4680],
-    ["Sandía · Display x 12 · 30 g ($390 c/u)",4680],
-    ["Sandía/Manzana · Display x 12 · 30 g ($390 c/u)",4680]
-  ],
-  "115":[
-    ["Caja x 12 un · 150 g (7 hs)",1690],
-    ["Paquete x 4 un · 50 g C/U (7 hs)",620]
-  ],
-  "oferta-saladix":[
-    ["Jamón · Tira x 6 un · 40 g ($816,66 c/u)",4900],
-    ["Pizza · Tira x 6 un · 40 g ($816,66 c/u)",4900]
-  ],
-  "129":[
-    ["Menta Cristal · 810 g",12900],
-    ["Miel & Menta · 335 g",4940]
-  ]
-};
-PRODUCTS.forEach(p=>{p.price=Number(p.price)||0;p.variants=(VARIANTS[p.id]||[]).map(v=>typeof v==='string'?{name:v,price:0}:Array.isArray(v)?{name:v[0],price:Number(v[1])||0}:{name:v.name,price:Number(v.price)||0,inStock:v.inStock,presentation:v.presentation,saleUnit:v.saleUnit,code:v.code,image:v.image,imageCrop:v.imageCrop||v.crop})});
 const BATCH_LIST=Array.from({length:100},(_,idx)=>window[`CATALOG_PRODUCTS_BATCH${idx+1}`]||[]);
 const BATCH1_CATALOG_PRODUCTS=BATCH_LIST[0];
 const BATCH2_CATALOG_PRODUCTS=BATCH_LIST[1];
