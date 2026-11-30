@@ -1,5 +1,5 @@
 // Ofertas semanales válidas del 30/11 al 04/12 inclusive (61 placas).
-// Carpeta de imágenes: assets/offers-20261130/ con nombres originales exactos.
+// Carpeta de imágenes: assets/offers-20261130/ numeradas 01.png a 61.png.
 (() => {
   const BASE_DIR = "assets/offers-20261130/";
 
@@ -12,7 +12,7 @@
       category: "Golosinas",
       price: 6990,
       unit: "Bolsa x 800 g",
-      image: BASE_DIR + "misky_2.jpg",
+      image: BASE_DIR + "60.png",
       offerWeek: "30/11 al 04/12",
       inStock: true
     },
@@ -24,19 +24,19 @@
       category: "Bebidas",
       price: 5400,
       unit: "C/U $540 — Display x 10 · Sin stock: Naranja/Mango, Manzana, Pera",
-      image: BASE_DIR + "RINDE 2 JUGOS OK_2.jpg",
+      image: BASE_DIR + "50.png",
       offerWeek: "30/11 al 04/12",
       inStock: true,
       variants: [
-        { name: "Naranja-Banana", code: "rinde-2", price: 5400, presentation: "Display x 10 ($540 c/u)", image: BASE_DIR + "RINDE 2 JUGOS OK_2.jpg" },
-        { name: "Naranja-Durazno", code: "rinde-2", price: 5400, presentation: "Display x 10 ($540 c/u)", image: BASE_DIR + "RINDE 2 JUGOS OK_2.jpg" },
-        { name: "Frutilla", code: "rinde-2", price: 5400, presentation: "Display x 10 ($540 c/u)", image: BASE_DIR + "RINDE 2 JUGOS OK_2.jpg" },
-        { name: "Ananá", code: "rinde-2", price: 5400, presentation: "Display x 10 ($540 c/u)", image: BASE_DIR + "RINDE 2 JUGOS OK_2.jpg" },
-        { name: "Pomelo Rosado", code: "rinde-2", price: 5400, presentation: "Display x 10 ($540 c/u)", image: BASE_DIR + "RINDE 2 JUGOS OK_2.jpg" },
-        { name: "Mix Frutal", code: "rinde-2", price: 5400, presentation: "Display x 10 ($540 c/u)", image: BASE_DIR + "RINDE 2 JUGOS OK_2.jpg" },
-        { name: "Limón", code: "rinde-2", price: 5400, presentation: "Display x 10 ($540 c/u)", image: BASE_DIR + "RINDE 2 JUGOS OK_2.jpg" },
-        { name: "Durazno", code: "rinde-2", price: 5400, presentation: "Display x 10 ($540 c/u)", image: BASE_DIR + "RINDE 2 JUGOS OK_2.jpg" },
-        { name: "Naranja", code: "rinde-2", price: 5400, presentation: "Display x 10 ($540 c/u)", image: BASE_DIR + "RINDE 2 JUGOS OK_2.jpg" }
+        { name: "Naranja-Banana", code: "rinde-2", price: 5400, presentation: "Display x 10 ($540 c/u)", image: BASE_DIR + "50.png" },
+        { name: "Naranja-Durazno", code: "rinde-2", price: 5400, presentation: "Display x 10 ($540 c/u)", image: BASE_DIR + "50.png" },
+        { name: "Frutilla", code: "rinde-2", price: 5400, presentation: "Display x 10 ($540 c/u)", image: BASE_DIR + "50.png" },
+        { name: "Ananá", code: "rinde-2", price: 5400, presentation: "Display x 10 ($540 c/u)", image: BASE_DIR + "50.png" },
+        { name: "Pomelo Rosado", code: "rinde-2", price: 5400, presentation: "Display x 10 ($540 c/u)", image: BASE_DIR + "50.png" },
+        { name: "Mix Frutal", code: "rinde-2", price: 5400, presentation: "Display x 10 ($540 c/u)", image: BASE_DIR + "50.png" },
+        { name: "Limón", code: "rinde-2", price: 5400, presentation: "Display x 10 ($540 c/u)", image: BASE_DIR + "50.png" },
+        { name: "Durazno", code: "rinde-2", price: 5400, presentation: "Display x 10 ($540 c/u)", image: BASE_DIR + "50.png" },
+        { name: "Naranja", code: "rinde-2", price: 5400, presentation: "Display x 10 ($540 c/u)", image: BASE_DIR + "50.png" }
       ]
     },
     {
@@ -47,12 +47,12 @@
       category: "Golosinas",
       price: 3792,
       unit: "C/U $158 — Bolsa x 24 / 432 g · Boca / River",
-      image: BASE_DIR + "RIVERYBOCA_2.jpg",
+      image: BASE_DIR + "51.png",
       offerWeek: "30/11 al 04/12",
       inStock: true,
       variants: [
-        { name: "Boca", code: "lheritier-br", price: 3792, presentation: "Bolsa x 24 / 432 g ($158 c/u)", image: BASE_DIR + "RIVERYBOCA_2.jpg" },
-        { name: "River", code: "lheritier-br", price: 3792, presentation: "Bolsa x 24 / 432 g ($158 c/u)", image: BASE_DIR + "RIVERYBOCA_2.jpg" }
+        { name: "Boca", code: "lheritier-br", price: 3792, presentation: "Bolsa x 24 / 432 g ($158 c/u)", image: BASE_DIR + "51.png" },
+        { name: "River", code: "lheritier-br", price: 3792, presentation: "Bolsa x 24 / 432 g ($158 c/u)", image: BASE_DIR + "51.png" }
       ]
     },
     {
@@ -63,14 +63,14 @@
       category: "Galletitas y Snacks",
       price: 10800,
       unit: "C/U $1.800 — Pack x 6 · Pizza, Jamón, Calabresa, Cheddar (90 g)",
-      image: BASE_DIR + "SALADIX ESTUCHES_2.jpg",
+      image: BASE_DIR + "52.png",
       offerWeek: "30/11 al 04/12",
       inStock: true,
       variants: [
-        { name: "Pizza", code: "saladix-est", price: 10800, presentation: "Pack x 6 ($1.800 c/u)", image: BASE_DIR + "SALADIX ESTUCHES_2.jpg" },
-        { name: "Jamón", code: "saladix-est", price: 10800, presentation: "Pack x 6 ($1.800 c/u)", image: BASE_DIR + "SALADIX ESTUCHES_2.jpg" },
-        { name: "Calabresa", code: "saladix-est", price: 10800, presentation: "Pack x 6 ($1.800 c/u)", image: BASE_DIR + "SALADIX ESTUCHES_2.jpg" },
-        { name: "Cheddar (90 g)", code: "saladix-est", price: 10800, presentation: "Pack x 6 ($1.800 c/u)", image: BASE_DIR + "SALADIX ESTUCHES_2.jpg" }
+        { name: "Pizza", code: "saladix-est", price: 10800, presentation: "Pack x 6 ($1.800 c/u)", image: BASE_DIR + "52.png" },
+        { name: "Jamón", code: "saladix-est", price: 10800, presentation: "Pack x 6 ($1.800 c/u)", image: BASE_DIR + "52.png" },
+        { name: "Calabresa", code: "saladix-est", price: 10800, presentation: "Pack x 6 ($1.800 c/u)", image: BASE_DIR + "52.png" },
+        { name: "Cheddar (90 g)", code: "saladix-est", price: 10800, presentation: "Pack x 6 ($1.800 c/u)", image: BASE_DIR + "52.png" }
       ]
     },
     {
@@ -81,13 +81,13 @@
       category: "Bebidas",
       price: 1890,
       unit: "C/U · Naranja, Manzanilla, Boldo",
-      image: BASE_DIR + "yerba verdeflor_2.jpg",
+      image: BASE_DIR + "61.png",
       offerWeek: "30/11 al 04/12",
       inStock: true,
       variants: [
-        { name: "Naranja", code: "verdeflor-500", price: 1890, presentation: "Paquete 500 g C/U", image: BASE_DIR + "yerba verdeflor_2.jpg" },
-        { name: "Manzanilla", code: "verdeflor-500", price: 1890, presentation: "Paquete 500 g C/U", image: BASE_DIR + "yerba verdeflor_2.jpg" },
-        { name: "Boldo", code: "verdeflor-500", price: 1890, presentation: "Paquete 500 g C/U", image: BASE_DIR + "yerba verdeflor_2.jpg" }
+        { name: "Naranja", code: "verdeflor-500", price: 1890, presentation: "Paquete 500 g C/U", image: BASE_DIR + "61.png" },
+        { name: "Manzanilla", code: "verdeflor-500", price: 1890, presentation: "Paquete 500 g C/U", image: BASE_DIR + "61.png" },
+        { name: "Boldo", code: "verdeflor-500", price: 1890, presentation: "Paquete 500 g C/U", image: BASE_DIR + "61.png" }
       ]
     },
     {
@@ -98,7 +98,7 @@
       category: "Golosinas",
       price: 5500,
       unit: "C/U $458,33 — Caja x 12 / 12 g c/u",
-      image: BASE_DIR + "YUMMY ROLLOS_2.jpg",
+      image: BASE_DIR + "53.png",
       offerWeek: "30/11 al 04/12",
       inStock: true
     },
@@ -110,14 +110,14 @@
       category: "Bebidas",
       price: 18300,
       unit: "C/U $1.525 — Pack x 12 · Cedrón, Burrito, Menta, Té Verde y Burrito",
-      image: BASE_DIR + "don arregui_2.jpg",
+      image: BASE_DIR + "57.png",
       offerWeek: "30/11 al 04/12",
       inStock: true,
       variants: [
-        { name: "Cedrón", code: "don-arregui-500", price: 18300, presentation: "Pack x 12 ($1.525 c/u)", image: BASE_DIR + "don arregui_2.jpg" },
-        { name: "Burrito", code: "don-arregui-500", price: 18300, presentation: "Pack x 12 ($1.525 c/u)", image: BASE_DIR + "don arregui_2.jpg" },
-        { name: "Menta", code: "don-arregui-500", price: 18300, presentation: "Pack x 12 ($1.525 c/u)", image: BASE_DIR + "don arregui_2.jpg" },
-        { name: "Té Verde y Burrito", code: "don-arregui-500", price: 18300, presentation: "Pack x 12 ($1.525 c/u)", image: BASE_DIR + "don arregui_2.jpg" }
+        { name: "Cedrón", code: "don-arregui-500", price: 18300, presentation: "Pack x 12 ($1.525 c/u)", image: BASE_DIR + "57.png" },
+        { name: "Burrito", code: "don-arregui-500", price: 18300, presentation: "Pack x 12 ($1.525 c/u)", image: BASE_DIR + "57.png" },
+        { name: "Menta", code: "don-arregui-500", price: 18300, presentation: "Pack x 12 ($1.525 c/u)", image: BASE_DIR + "57.png" },
+        { name: "Té Verde y Burrito", code: "don-arregui-500", price: 18300, presentation: "Pack x 12 ($1.525 c/u)", image: BASE_DIR + "57.png" }
       ]
     },
     {
@@ -128,7 +128,7 @@
       category: "Golosinas",
       price: 12000,
       unit: "C/U $800 — Display x 15 (Antes $14.900)",
-      image: BASE_DIR + "FULL MANI_2.jpg",
+      image: BASE_DIR + "43.png",
       offerWeek: "30/11 al 04/12",
       inStock: true
     },
@@ -140,12 +140,12 @@
       category: "Alfajores",
       price: 1299,
       unit: "C/U · Blanco, Negro",
-      image: BASE_DIR + "jorgelin alfajores_2.jpg",
+      image: BASE_DIR + "58.png",
       offerWeek: "30/11 al 04/12",
       inStock: true,
       variants: [
-        { name: "Blanco", code: "jorgelin-85", price: 1299, presentation: "85 g C/U", image: BASE_DIR + "jorgelin alfajores_2.jpg" },
-        { name: "Negro", code: "jorgelin-85", price: 1299, presentation: "85 g C/U", image: BASE_DIR + "jorgelin alfajores_2.jpg" }
+        { name: "Blanco", code: "jorgelin-85", price: 1299, presentation: "85 g C/U", image: BASE_DIR + "58.png" },
+        { name: "Negro", code: "jorgelin-85", price: 1299, presentation: "85 g C/U", image: BASE_DIR + "58.png" }
       ]
     },
     {
@@ -156,7 +156,7 @@
       category: "Golosinas",
       price: 4920,
       unit: "C/U $410 — Caja x 12 / 420 g neto",
-      image: BASE_DIR + "MISKY ROLLO_2.jpg",
+      image: BASE_DIR + "46.png",
       offerWeek: "30/11 al 04/12",
       inStock: true
     },
@@ -168,7 +168,7 @@
       category: "Galletitas y Snacks",
       price: 25440,
       unit: "C/U $1.590 — Caja x 16",
-      image: BASE_DIR + "MEDIATARDESAN_2.jpg",
+      image: BASE_DIR + "45.png",
       offerWeek: "30/11 al 04/12",
       inStock: true
     },
@@ -180,7 +180,7 @@
       category: "Navidad y Pan Dulce",
       price: 22140,
       unit: "C/U $3.690 — Caja x 6",
-      image: BASE_DIR + "Oferta navideña de pan dulce Don Satur_2.png",
+      image: BASE_DIR + "47.png",
       offerWeek: "30/11 al 04/12",
       inStock: true
     },
@@ -192,7 +192,7 @@
       category: "Navidad y Pan Dulce",
       price: 22740,
       unit: "C/U $3.790 — Caja x 6",
-      image: BASE_DIR + "Pan Dulce Don Satur con Chips_2.png",
+      image: BASE_DIR + "49.png",
       offerWeek: "30/11 al 04/12",
       inStock: true
     },
@@ -204,16 +204,16 @@
       category: "Budines y Repostería",
       price: 23000,
       unit: "C/U $1.150 (Caja x 20 = $23.000)",
-      image: BASE_DIR + "POZO BUDINES X 170G PRECIO N_2.jpg",
+      image: BASE_DIR + "48.png",
       offerWeek: "30/11 al 04/12",
       inStock: true,
       variants: [
-        { name: "Vainilla", code: "pozo-budin-170", price: 23000, presentation: "Caja x 20 ($1.150 c/u)", image: BASE_DIR + "POZO BUDINES X 170G PRECIO N_2.jpg" },
-        { name: "Marmolado", code: "pozo-budin-170", price: 23000, presentation: "Caja x 20 ($1.150 c/u)", image: BASE_DIR + "POZO BUDINES X 170G PRECIO N_2.jpg" },
-        { name: "Frutas", code: "pozo-budin-170", price: 23000, presentation: "Caja x 20 ($1.150 c/u)", image: BASE_DIR + "POZO BUDINES X 170G PRECIO N_2.jpg" },
-        { name: "c/Chips", code: "pozo-budin-170", price: 23000, presentation: "Caja x 20 ($1.150 c/u)", image: BASE_DIR + "POZO BUDINES X 170G PRECIO N_2.jpg" },
-        { name: "Relleno Dulce de Leche", code: "pozo-budin-170", price: 23000, presentation: "Caja x 20 ($1.150 c/u)", image: BASE_DIR + "POZO BUDINES X 170G PRECIO N_2.jpg" },
-        { name: "Vainilla Relleno Chocolate", code: "pozo-budin-170", price: 23000, presentation: "Caja x 20 ($1.150 c/u)", image: BASE_DIR + "POZO BUDINES X 170G PRECIO N_2.jpg" }
+        { name: "Vainilla", code: "pozo-budin-170", price: 23000, presentation: "Caja x 20 ($1.150 c/u)", image: BASE_DIR + "48.png" },
+        { name: "Marmolado", code: "pozo-budin-170", price: 23000, presentation: "Caja x 20 ($1.150 c/u)", image: BASE_DIR + "48.png" },
+        { name: "Frutas", code: "pozo-budin-170", price: 23000, presentation: "Caja x 20 ($1.150 c/u)", image: BASE_DIR + "48.png" },
+        { name: "c/Chips", code: "pozo-budin-170", price: 23000, presentation: "Caja x 20 ($1.150 c/u)", image: BASE_DIR + "48.png" },
+        { name: "Relleno Dulce de Leche", code: "pozo-budin-170", price: 23000, presentation: "Caja x 20 ($1.150 c/u)", image: BASE_DIR + "48.png" },
+        { name: "Vainilla Relleno Chocolate", code: "pozo-budin-170", price: 23000, presentation: "Caja x 20 ($1.150 c/u)", image: BASE_DIR + "48.png" }
       ]
     },
     {
@@ -224,7 +224,7 @@
       category: "Golosinas",
       price: 2590,
       unit: "C/U",
-      image: BASE_DIR + "Promoción navideña de Mantecol con luces cálidas_2.png",
+      image: BASE_DIR + "54.png",
       offerWeek: "30/11 al 04/12",
       inStock: true
     },
@@ -236,12 +236,12 @@
       category: "Golosinas",
       price: 15120,
       unit: "12 un x 41 g ($15.120 · $1.260 c/u) · 9 un x 64 g ($13.320 · $1.480 c/u)",
-      image: BASE_DIR + "Promoción navideña de Mantecol con regalos_2.png",
+      image: BASE_DIR + "55.png",
       offerWeek: "30/11 al 04/12",
       inStock: true,
       variants: [
-        { name: "12 un x 41 g", code: "mantecol-clasico", price: 15120, presentation: "12 un x 41 g ($1.260 c/u)", image: BASE_DIR + "Promoción navideña de Mantecol con regalos_2.png" },
-        { name: "9 un x 64 g", code: "mantecol-clasico", price: 13320, presentation: "9 un x 64 g ($1.480 c/u)", image: BASE_DIR + "Promoción navideña de Mantecol con regalos_2.png" }
+        { name: "12 un x 41 g", code: "mantecol-clasico", price: 15120, presentation: "12 un x 41 g ($1.260 c/u)", image: BASE_DIR + "55.png" },
+        { name: "9 un x 64 g", code: "mantecol-clasico", price: 13320, presentation: "9 un x 64 g ($1.480 c/u)", image: BASE_DIR + "55.png" }
       ]
     },
     {
@@ -252,7 +252,7 @@
       category: "Navidad y Pan Dulce",
       price: 31920,
       unit: "C/U $3.990 — Caja x 8",
-      image: BASE_DIR + "063_Fantoche_cod_157_2.png",
+      image: BASE_DIR + "16.png",
       offerWeek: "30/11 al 04/12",
       inStock: true
     },
@@ -264,12 +264,12 @@
       category: "Budines y Repostería",
       price: 14700,
       unit: "C/U $1.470 — Caja x 10 · Chocolate, Limón",
-      image: BASE_DIR + "159_2.jpg",
+      image: BASE_DIR + "30.png",
       offerWeek: "30/11 al 04/12",
       inStock: true,
       variants: [
-        { name: "Chocolate", code: "159", price: 14700, presentation: "Caja x 10 ($1.470 c/u)", image: BASE_DIR + "159_2.jpg" },
-        { name: "Limón", code: "159", price: 14700, presentation: "Caja x 10 ($1.470 c/u)", image: BASE_DIR + "159_2.jpg" }
+        { name: "Chocolate", code: "159", price: 14700, presentation: "Caja x 10 ($1.470 c/u)", image: BASE_DIR + "30.png" },
+        { name: "Limón", code: "159", price: 14700, presentation: "Caja x 10 ($1.470 c/u)", image: BASE_DIR + "30.png" }
       ]
     },
     {
@@ -280,12 +280,12 @@
       category: "Alfajores",
       price: 970,
       unit: "C/U · Blanco (50 g), Negro (55 g)",
-      image: BASE_DIR + "jorgito alfajor_2.jpg",
+      image: BASE_DIR + "59.png",
       offerWeek: "30/11 al 04/12",
       inStock: true,
       variants: [
-        { name: "Blanco (50 g)", code: "jorgito-55", price: 970, presentation: "50 g C/U", image: BASE_DIR + "jorgito alfajor_2.jpg" },
-        { name: "Negro (55 g)", code: "jorgito-55", price: 970, presentation: "55 g C/U", image: BASE_DIR + "jorgito alfajor_2.jpg" }
+        { name: "Blanco (50 g)", code: "jorgito-55", price: 970, presentation: "50 g C/U", image: BASE_DIR + "59.png" },
+        { name: "Negro (55 g)", code: "jorgito-55", price: 970, presentation: "55 g C/U", image: BASE_DIR + "59.png" }
       ]
     },
     {
@@ -296,7 +296,7 @@
       category: "Galletitas y Snacks",
       price: 21350,
       unit: "C/U $1.525 — Caja x 14",
-      image: BASE_DIR + "MEDIATARDE_2.jpg",
+      image: BASE_DIR + "44.png",
       offerWeek: "30/11 al 04/12",
       inStock: true
     },
@@ -308,12 +308,12 @@
       category: "Golosinas",
       price: 5200,
       unit: "Bolsa x 700 g · Dropsy Selva Masticable, Bull Dog Masticable",
-      image: BASE_DIR + "165_2.jpg",
+      image: BASE_DIR + "35.png",
       offerWeek: "30/11 al 04/12",
       inStock: true,
       variants: [
-        { name: "Dropsy Selva Masticable", code: "165", price: 5200, presentation: "Bolsa x 700 g", image: BASE_DIR + "165_2.jpg" },
-        { name: "Bull Dog Masticable", code: "165", price: 5200, presentation: "Bolsa x 700 g", image: BASE_DIR + "165_2.jpg" }
+        { name: "Dropsy Selva Masticable", code: "165", price: 5200, presentation: "Bolsa x 700 g", image: BASE_DIR + "35.png" },
+        { name: "Bull Dog Masticable", code: "165", price: 5200, presentation: "Bolsa x 700 g", image: BASE_DIR + "35.png" }
       ]
     },
     {
@@ -324,7 +324,7 @@
       category: "Galletitas y Snacks",
       price: 11280,
       unit: "C/U $940 — Pack x 12",
-      image: BASE_DIR + "166_2.jpg",
+      image: BASE_DIR + "36.png",
       offerWeek: "30/11 al 04/12",
       inStock: true
     },
@@ -336,7 +336,7 @@
       category: "Galletitas y Snacks",
       price: 12960,
       unit: "C/U $1.080 — Caja x 12",
-      image: BASE_DIR + "167_2.jpg",
+      image: BASE_DIR + "37.png",
       offerWeek: "30/11 al 04/12",
       inStock: true
     },
@@ -348,7 +348,7 @@
       category: "Galletitas y Snacks",
       price: 18480,
       unit: "C/U $1.540 (Caja x 12 = $18.480)",
-      image: BASE_DIR + "170_2.jpg",
+      image: BASE_DIR + "38.png",
       offerWeek: "30/11 al 04/12",
       inStock: true
     },
@@ -360,12 +360,12 @@
       category: "Galletitas y Snacks",
       price: 18480,
       unit: "C/U $1.540 (Caja x 12 = $18.480) · c/Chips, Topings",
-      image: BASE_DIR + "171_2.jpg",
+      image: BASE_DIR + "39.png",
       offerWeek: "30/11 al 04/12",
       inStock: true,
       variants: [
-        { name: "c/Chips", code: "171", price: 18480, presentation: "Caja x 12 ($1.540 c/u)", image: BASE_DIR + "171_2.jpg" },
-        { name: "Topings", code: "171", price: 18480, presentation: "Caja x 12 ($1.540 c/u)", image: BASE_DIR + "171_2.jpg" }
+        { name: "c/Chips", code: "171", price: 18480, presentation: "Caja x 12 ($1.540 c/u)", image: BASE_DIR + "39.png" },
+        { name: "Topings", code: "171", price: 18480, presentation: "Caja x 12 ($1.540 c/u)", image: BASE_DIR + "39.png" }
       ]
     },
     {
@@ -376,7 +376,7 @@
       category: "Golosinas",
       price: 4920,
       unit: "C/U $410 — Display x 12",
-      image: BASE_DIR + "BILLIKEN ROLLO_2.jpg",
+      image: BASE_DIR + "40.png",
       offerWeek: "30/11 al 04/12",
       inStock: true
     },
@@ -388,7 +388,7 @@
       category: "Budines y Repostería",
       price: 1990,
       unit: "C/U",
-      image: BASE_DIR + "BON MASE_2.jpg",
+      image: BASE_DIR + "41.png",
       offerWeek: "30/11 al 04/12",
       inStock: true
     },
@@ -400,7 +400,7 @@
       category: "Golosinas",
       price: 4900,
       unit: "Bolsa x 24",
-      image: BASE_DIR + "CHUPETINEVOLUTION_2.jpg",
+      image: BASE_DIR + "42.png",
       offerWeek: "30/11 al 04/12",
       inStock: true
     },
@@ -412,7 +412,7 @@
       category: "Golosinas",
       price: 6720,
       unit: "C/U $280 — Display x 24",
-      image: BASE_DIR + "162_2.jpg",
+      image: BASE_DIR + "33.png",
       offerWeek: "30/11 al 04/12",
       inStock: true
     },
@@ -424,12 +424,12 @@
       category: "Galletitas y Snacks",
       price: 15840,
       unit: "200 g Caja x 24 ($15.840 · $660 c/u) · 400 g Caja x 12 ($13.680 · $1.140 c/u)",
-      image: BASE_DIR + "163_2.jpg",
+      image: BASE_DIR + "34.png",
       offerWeek: "30/11 al 04/12",
       inStock: true,
       variants: [
-        { name: "200 g (Caja x 24 un)", code: "163", price: 15840, presentation: "Caja x 24 ($660 c/u)", image: BASE_DIR + "163_2.jpg" },
-        { name: "400 g (Caja x 12 un)", code: "163", price: 13680, presentation: "Caja x 12 ($1.140 c/u)", image: BASE_DIR + "163_2.jpg" }
+        { name: "200 g (Caja x 24 un)", code: "163", price: 15840, presentation: "Caja x 24 ($660 c/u)", image: BASE_DIR + "34.png" },
+        { name: "400 g (Caja x 12 un)", code: "163", price: 13680, presentation: "Caja x 12 ($1.140 c/u)", image: BASE_DIR + "34.png" }
       ]
     },
     {
@@ -440,7 +440,7 @@
       category: "Golosinas",
       price: 14200,
       unit: "C/U $142,00 — Estuche x 100",
-      image: BASE_DIR + "075_Bel_cod_3_2.png",
+      image: BASE_DIR + "25.png",
       offerWeek: "30/11 al 04/12",
       inStock: true
     },
@@ -452,12 +452,12 @@
       category: "Galletitas y Snacks",
       price: 17280,
       unit: "C/U $960 (Caja x 18 = $17.280) · Triángulo (Hojaldre), Larguitas (Hojaldre)",
-      image: BASE_DIR + "085_MAFALDAS_2.png",
+      image: BASE_DIR + "26.png",
       offerWeek: "30/11 al 04/12",
       inStock: true,
       variants: [
-        { name: "Triángulo (Hojaldre)", code: "085", price: 17280, presentation: "Caja x 18 ($960 c/u)", image: BASE_DIR + "085_MAFALDAS_2.png" },
-        { name: "Larguitas (Hojaldre)", code: "085", price: 17280, presentation: "Caja x 18 ($960 c/u)", image: BASE_DIR + "085_MAFALDAS_2.png" }
+        { name: "Triángulo (Hojaldre)", code: "085", price: 17280, presentation: "Caja x 18 ($960 c/u)", image: BASE_DIR + "26.png" },
+        { name: "Larguitas (Hojaldre)", code: "085", price: 17280, presentation: "Caja x 18 ($960 c/u)", image: BASE_DIR + "26.png" }
       ]
     },
     {
@@ -468,7 +468,7 @@
       category: "Galletitas y Snacks",
       price: 35280,
       unit: "C/U $980 (Caja x 36 = $35.280)",
-      image: BASE_DIR + "092_TURIMAR_2.jpg",
+      image: BASE_DIR + "27.png",
       offerWeek: "30/11 al 04/12",
       inStock: true
     },
@@ -480,7 +480,7 @@
       category: "Almacén",
       price: 13900,
       unit: "C/U $695 — Caja x 20",
-      image: BASE_DIR + "096_QUESERA_2.jpg",
+      image: BASE_DIR + "28.png",
       offerWeek: "30/11 al 04/12",
       inStock: true
     },
@@ -492,7 +492,7 @@
       category: "Limpieza y Hogar",
       price: 590,
       unit: "C/U",
-      image: BASE_DIR + "099_puloil_2.jpg",
+      image: BASE_DIR + "29.png",
       offerWeek: "30/11 al 04/12",
       inStock: true
     },
@@ -504,13 +504,13 @@
       category: "Golosinas",
       price: 599,
       unit: "C/U · Frutilla, Chocolate, Vainilla",
-      image: BASE_DIR + "160_2.jpg",
+      image: BASE_DIR + "31.png",
       offerWeek: "30/11 al 04/12",
       inStock: true,
       variants: [
-        { name: "Frutilla", code: "160", price: 599, presentation: "100 g C/U", image: BASE_DIR + "160_2.jpg" },
-        { name: "Chocolate", code: "160", price: 599, presentation: "100 g C/U", image: BASE_DIR + "160_2.jpg" },
-        { name: "Vainilla", code: "160", price: 599, presentation: "100 g C/U", image: BASE_DIR + "160_2.jpg" }
+        { name: "Frutilla", code: "160", price: 599, presentation: "100 g C/U", image: BASE_DIR + "31.png" },
+        { name: "Chocolate", code: "160", price: 599, presentation: "100 g C/U", image: BASE_DIR + "31.png" },
+        { name: "Vainilla", code: "160", price: 599, presentation: "100 g C/U", image: BASE_DIR + "31.png" }
       ]
     },
     {
@@ -521,12 +521,12 @@
       category: "Golosinas",
       price: 2600,
       unit: "Bolsa x 50 · Frutal, Dulce de Leche",
-      image: BASE_DIR + "161_2.jpg",
+      image: BASE_DIR + "32.png",
       offerWeek: "30/11 al 04/12",
       inStock: true,
       variants: [
-        { name: "Frutal", code: "161", price: 2600, presentation: "Bolsa x 50 (450 g)", image: BASE_DIR + "161_2.jpg" },
-        { name: "Dulce de Leche", code: "161", price: 2600, presentation: "Bolsa x 50 (450 g)", image: BASE_DIR + "161_2.jpg" }
+        { name: "Frutal", code: "161", price: 2600, presentation: "Bolsa x 50 (450 g)", image: BASE_DIR + "32.png" },
+        { name: "Dulce de Leche", code: "161", price: 2600, presentation: "Bolsa x 50 (450 g)", image: BASE_DIR + "32.png" }
       ]
     },
     {
@@ -537,7 +537,7 @@
       category: "Golosinas",
       price: 4900,
       unit: "C/U $49,00 — Display x 100",
-      image: BASE_DIR + "070_Open_Candy_cod_86_2.png",
+      image: BASE_DIR + "22.png",
       offerWeek: "30/11 al 04/12",
       inStock: true
     },
@@ -549,7 +549,7 @@
       category: "Golosinas",
       price: 5900,
       unit: "Bolsa x 450 g",
-      image: BASE_DIR + "074_bel_2.jpg",
+      image: BASE_DIR + "24.png",
       offerWeek: "30/11 al 04/12",
       inStock: true
     },
@@ -561,7 +561,7 @@
       category: "Golosinas",
       price: 2800,
       unit: "Bolsa x 250 g",
-      image: BASE_DIR + "050_Rican_cod_67.png",
+      image: BASE_DIR + "13.png",
       offerWeek: "30/11 al 04/12",
       inStock: true
     },
@@ -573,7 +573,7 @@
       category: "Golosinas",
       price: 4800,
       unit: "C/U $96,00 — Display x 50",
-      image: BASE_DIR + "053_Rompe_Muelas_cod_8.png",
+      image: BASE_DIR + "14.png",
       offerWeek: "30/11 al 04/12",
       inStock: true
     },
@@ -585,7 +585,7 @@
       category: "Galletitas y Snacks",
       price: 32040,
       unit: "C/U $890 (Caja x 36 = $32.040)",
-      image: BASE_DIR + "058_Turimar_cod_131.png",
+      image: BASE_DIR + "15.png",
       offerWeek: "30/11 al 04/12",
       inStock: true
     },
@@ -597,15 +597,15 @@
       category: "Golosinas",
       price: 3500,
       unit: "C/U $35,00 — Display x 100 · Menta, Uva, Banana, Tutti Frutti, Frutilla",
-      image: BASE_DIR + "065_FIERITA X 100.jpg",
+      image: BASE_DIR + "17.png",
       offerWeek: "30/11 al 04/12",
       inStock: true,
       variants: [
-        { name: "Menta", code: "065", price: 3500, presentation: "Display x 100 ($35 c/u)", image: BASE_DIR + "065_FIERITA X 100.jpg" },
-        { name: "Uva", code: "065", price: 3500, presentation: "Display x 100 ($35 c/u)", image: BASE_DIR + "065_FIERITA X 100.jpg" },
-        { name: "Banana", code: "065", price: 3500, presentation: "Display x 100 ($35 c/u)", image: BASE_DIR + "065_FIERITA X 100.jpg" },
-        { name: "Tutti Frutti", code: "065", price: 3500, presentation: "Display x 100 ($35 c/u)", image: BASE_DIR + "065_FIERITA X 100.jpg" },
-        { name: "Frutilla", code: "065", price: 3500, presentation: "Display x 100 ($35 c/u)", image: BASE_DIR + "065_FIERITA X 100.jpg" }
+        { name: "Menta", code: "065", price: 3500, presentation: "Display x 100 ($35 c/u)", image: BASE_DIR + "17.png" },
+        { name: "Uva", code: "065", price: 3500, presentation: "Display x 100 ($35 c/u)", image: BASE_DIR + "17.png" },
+        { name: "Banana", code: "065", price: 3500, presentation: "Display x 100 ($35 c/u)", image: BASE_DIR + "17.png" },
+        { name: "Tutti Frutti", code: "065", price: 3500, presentation: "Display x 100 ($35 c/u)", image: BASE_DIR + "17.png" },
+        { name: "Frutilla", code: "065", price: 3500, presentation: "Display x 100 ($35 c/u)", image: BASE_DIR + "17.png" }
       ]
     },
     {
@@ -616,13 +616,13 @@
       category: "Golosinas",
       price: 3300,
       unit: "C/U $66,00 — Display x 50 · Menta, Frutilla, Tutti Frutti",
-      image: BASE_DIR + "066_RELLENOS FIERITAS.jpg",
+      image: BASE_DIR + "18.png",
       offerWeek: "30/11 al 04/12",
       inStock: true,
       variants: [
-        { name: "Menta", code: "066", price: 3300, presentation: "Display x 50 ($66 c/u)", image: BASE_DIR + "066_RELLENOS FIERITAS.jpg" },
-        { name: "Frutilla", code: "066", price: 3300, presentation: "Display x 50 ($66 c/u)", image: BASE_DIR + "066_RELLENOS FIERITAS.jpg" },
-        { name: "Tutti Frutti", code: "066", price: 3300, presentation: "Display x 50 ($66 c/u)", image: BASE_DIR + "066_RELLENOS FIERITAS.jpg" }
+        { name: "Menta", code: "066", price: 3300, presentation: "Display x 50 ($66 c/u)", image: BASE_DIR + "18.png" },
+        { name: "Frutilla", code: "066", price: 3300, presentation: "Display x 50 ($66 c/u)", image: BASE_DIR + "18.png" },
+        { name: "Tutti Frutti", code: "066", price: 3300, presentation: "Display x 50 ($66 c/u)", image: BASE_DIR + "18.png" }
       ]
     },
     {
@@ -633,7 +633,7 @@
       category: "Golosinas",
       price: 4800,
       unit: "Bolsa x 200",
-      image: BASE_DIR + "067_pinballs masticable.jpg",
+      image: BASE_DIR + "19.png",
       offerWeek: "30/11 al 04/12",
       inStock: true
     },
@@ -645,13 +645,13 @@
       category: "Golosinas",
       price: 3300,
       unit: "C/U $66,00 — Display x 50 · Arándano, Frutilla, Mandarina",
-      image: BASE_DIR + "069_FIERITA MAESTROS DEL TERROR X 50 UN.jpg",
+      image: BASE_DIR + "21.png",
       offerWeek: "30/11 al 04/12",
       inStock: true,
       variants: [
-        { name: "Arándano", code: "069", price: 3300, presentation: "Display x 50 ($66 c/u)", image: BASE_DIR + "069_FIERITA MAESTROS DEL TERROR X 50 UN.jpg" },
-        { name: "Frutilla", code: "069", price: 3300, presentation: "Display x 50 ($66 c/u)", image: BASE_DIR + "069_FIERITA MAESTROS DEL TERROR X 50 UN.jpg" },
-        { name: "Mandarina", code: "069", price: 3300, presentation: "Display x 50 ($66 c/u)", image: BASE_DIR + "069_FIERITA MAESTROS DEL TERROR X 50 UN.jpg" }
+        { name: "Arándano", code: "069", price: 3300, presentation: "Display x 50 ($66 c/u)", image: BASE_DIR + "21.png" },
+        { name: "Frutilla", code: "069", price: 3300, presentation: "Display x 50 ($66 c/u)", image: BASE_DIR + "21.png" },
+        { name: "Mandarina", code: "069", price: 3300, presentation: "Display x 50 ($66 c/u)", image: BASE_DIR + "21.png" }
       ]
     },
     {
@@ -662,12 +662,12 @@
       category: "Golosinas",
       price: 6800,
       unit: "C/U $136 — Display x 50 · Maestros del Terror (Multifruta), Frutilla",
-      image: BASE_DIR + "070_MAESTROS DEL TERRROR.jpg",
+      image: BASE_DIR + "23.png",
       offerWeek: "30/11 al 04/12",
       inStock: true,
       variants: [
-        { name: "Maestros del Terror (Multifruta)", code: "070", price: 6800, presentation: "Display x 50 ($136 c/u)", image: BASE_DIR + "070_MAESTROS DEL TERRROR.jpg" },
-        { name: "Frutilla", code: "070", price: 6800, presentation: "Display x 50 ($136 c/u)", image: BASE_DIR + "070_MAESTROS DEL TERRROR.jpg" }
+        { name: "Maestros del Terror (Multifruta)", code: "070", price: 6800, presentation: "Display x 50 ($136 c/u)", image: BASE_DIR + "23.png" },
+        { name: "Frutilla", code: "070", price: 6800, presentation: "Display x 50 ($136 c/u)", image: BASE_DIR + "23.png" }
       ]
     },
     {
@@ -678,7 +678,7 @@
       category: "Golosinas",
       price: 4100,
       unit: "C/U $85,42 — Display x 48",
-      image: BASE_DIR + "043_Oblita_cod_012.png",
+      image: BASE_DIR + "11.png",
       offerWeek: "30/11 al 04/12",
       inStock: true
     },
@@ -690,7 +690,7 @@
       category: "Golosinas",
       price: 4800,
       unit: "Bolsa x 500 g",
-      image: BASE_DIR + "045_Peccin_cod_33.png",
+      image: BASE_DIR + "12.png",
       offerWeek: "30/11 al 04/12",
       inStock: true
     },
@@ -702,13 +702,13 @@
       category: "Golosinas",
       price: 9900,
       unit: "Bolsa x 1 kg · Eucalipto, Fantasía, Jelly Roll",
-      image: BASE_DIR + "007_Arcor_cod_158.png",
+      image: BASE_DIR + "04.png",
       offerWeek: "30/11 al 04/12",
       inStock: true,
       variants: [
-        { name: "Eucalipto", code: "158", price: 9900, presentation: "Bolsa x 1 kg", image: BASE_DIR + "007_Arcor_cod_158.png" },
-        { name: "Fantasía", code: "158", price: 9900, presentation: "Bolsa x 1 kg", image: BASE_DIR + "007_Arcor_cod_158.png" },
-        { name: "Jelly Roll", code: "158", price: 9900, presentation: "Bolsa x 1 kg", image: BASE_DIR + "007_Arcor_cod_158.png" }
+        { name: "Eucalipto", code: "158", price: 9900, presentation: "Bolsa x 1 kg", image: BASE_DIR + "04.png" },
+        { name: "Fantasía", code: "158", price: 9900, presentation: "Bolsa x 1 kg", image: BASE_DIR + "04.png" },
+        { name: "Jelly Roll", code: "158", price: 9900, presentation: "Bolsa x 1 kg", image: BASE_DIR + "04.png" }
       ]
     },
     {
@@ -719,16 +719,16 @@
       category: "Golosinas",
       price: 4680,
       unit: "C/U $390 — Display x 12 · Tutti, Uva/Mandarina, Uva, Tutti/Limón, Sandía, Sandía/Manzana",
-      image: BASE_DIR + "013_Billiken_cod_80.png",
+      image: BASE_DIR + "05.png",
       offerWeek: "30/11 al 04/12",
       inStock: true,
       variants: [
-        { name: "Tutti", code: "80", price: 4680, presentation: "Display x 12 ($390 c/u)", image: BASE_DIR + "013_Billiken_cod_80.png" },
-        { name: "Uva/Mandarina", code: "80", price: 4680, presentation: "Display x 12 ($390 c/u)", image: BASE_DIR + "013_Billiken_cod_80.png" },
-        { name: "Uva", code: "80", price: 4680, presentation: "Display x 12 ($390 c/u)", image: BASE_DIR + "013_Billiken_cod_80.png" },
-        { name: "Tutti/Limón", code: "80", price: 4680, presentation: "Display x 12 ($390 c/u)", image: BASE_DIR + "013_Billiken_cod_80.png" },
-        { name: "Sandía", code: "80", price: 4680, presentation: "Display x 12 ($390 c/u)", image: BASE_DIR + "013_Billiken_cod_80.png" },
-        { name: "Sandía/Manzana", code: "80", price: 4680, presentation: "Display x 12 ($390 c/u)", image: BASE_DIR + "013_Billiken_cod_80.png" }
+        { name: "Tutti", code: "80", price: 4680, presentation: "Display x 12 ($390 c/u)", image: BASE_DIR + "05.png" },
+        { name: "Uva/Mandarina", code: "80", price: 4680, presentation: "Display x 12 ($390 c/u)", image: BASE_DIR + "05.png" },
+        { name: "Uva", code: "80", price: 4680, presentation: "Display x 12 ($390 c/u)", image: BASE_DIR + "05.png" },
+        { name: "Tutti/Limón", code: "80", price: 4680, presentation: "Display x 12 ($390 c/u)", image: BASE_DIR + "05.png" },
+        { name: "Sandía", code: "80", price: 4680, presentation: "Display x 12 ($390 c/u)", image: BASE_DIR + "05.png" },
+        { name: "Sandía/Manzana", code: "80", price: 4680, presentation: "Display x 12 ($390 c/u)", image: BASE_DIR + "05.png" }
       ]
     },
     {
@@ -739,7 +739,7 @@
       category: "Golosinas",
       price: 6912,
       unit: "C/U $288,00 — Display x 24",
-      image: BASE_DIR + "023_Billiken_cod_174.png",
+      image: BASE_DIR + "06.png",
       offerWeek: "30/11 al 04/12",
       inStock: true
     },
@@ -751,12 +751,12 @@
       category: "Limpieza y Hogar",
       price: 1690,
       unit: "Caja x 12 un 150 g ($1.690) · Paquete x 4 un 50 g ($620 c/u)",
-      image: BASE_DIR + "024_Buho_cod_115.jpg",
+      image: BASE_DIR + "07.png",
       offerWeek: "30/11 al 04/12",
       inStock: true,
       variants: [
-        { name: "Caja x 12 un (150 g)", code: "115", price: 1690, presentation: "Caja x 12 un (150 g)", image: BASE_DIR + "024_Buho_cod_115.jpg" },
-        { name: "Paquete x 4 un (50 g)", code: "115", price: 620, presentation: "Paquete x 4 un (50 g) C/U", image: BASE_DIR + "024_Buho_cod_115.jpg" }
+        { name: "Caja x 12 un (150 g)", code: "115", price: 1690, presentation: "Caja x 12 un (150 g)", image: BASE_DIR + "07.png" },
+        { name: "Paquete x 4 un (50 g)", code: "115", price: 620, presentation: "Paquete x 4 un (50 g) C/U", image: BASE_DIR + "07.png" }
       ]
     },
     {
@@ -767,7 +767,7 @@
       category: "Kiosco y Bazar",
       price: 5200,
       unit: "C/U $208,00 — Exhibidor x 25",
-      image: BASE_DIR + "030_Fuegolandia_cod_140.png",
+      image: BASE_DIR + "08.png",
       offerWeek: "30/11 al 04/12",
       inStock: true
     },
@@ -779,7 +779,7 @@
       category: "Galletitas y Snacks",
       price: 1590,
       unit: "Paquete x 200 g",
-      image: BASE_DIR + "033_Glin_s_cod_130.png",
+      image: BASE_DIR + "09.png",
       offerWeek: "30/11 al 04/12",
       inStock: true
     },
@@ -791,7 +791,7 @@
       category: "Almacén",
       price: 13500,
       unit: "C/U $675 — Caja x 20",
-      image: BASE_DIR + "039_Natura_cod_170.jpg",
+      image: BASE_DIR + "10.png",
       offerWeek: "30/11 al 04/12",
       inStock: true
     },
@@ -803,7 +803,7 @@
       category: "Golosinas",
       price: 4100,
       unit: "C/U $85,42 — Display x 48",
-      image: BASE_DIR + "042_Oblita_cod_011.jpg",
+      image: BASE_DIR + "56.png",
       offerWeek: "30/11 al 04/12",
       inStock: true
     },
@@ -815,12 +815,12 @@
       category: "Galletitas y Snacks",
       price: 4900,
       unit: "C/U $816,66 — Tira x 6 · Jamón, Pizza",
-      image: BASE_DIR + "003_SALADIX.jpg",
+      image: BASE_DIR + "20.png",
       offerWeek: "30/11 al 04/12",
       inStock: true,
       variants: [
-        { name: "Jamón", code: "saladix-tira-6", price: 4900, presentation: "Tira x 6 ($816,66 c/u)", image: BASE_DIR + "003_SALADIX.jpg" },
-        { name: "Pizza", code: "saladix-tira-6", price: 4900, presentation: "Tira x 6 ($816,66 c/u)", image: BASE_DIR + "003_SALADIX.jpg" }
+        { name: "Jamón", code: "saladix-tira-6", price: 4900, presentation: "Tira x 6 ($816,66 c/u)", image: BASE_DIR + "20.png" },
+        { name: "Pizza", code: "saladix-tira-6", price: 4900, presentation: "Tira x 6 ($816,66 c/u)", image: BASE_DIR + "20.png" }
       ]
     },
     {
@@ -831,7 +831,7 @@
       category: "Golosinas",
       price: 60000,
       unit: "C/U $5.000 (Caja x 12 = $60.000)",
-      image: BASE_DIR + "004_Arcor_cod_107.jpg",
+      image: BASE_DIR + "03.png",
       offerWeek: "30/11 al 04/12",
       inStock: true
     },
@@ -843,7 +843,7 @@
       category: "Golosinas",
       price: 1990,
       unit: "C/U",
-      image: BASE_DIR + "001_Alteza_cod_17.jpg",
+      image: BASE_DIR + "01.png",
       offerWeek: "30/11 al 04/12",
       inStock: true
     },
@@ -855,12 +855,12 @@
       category: "Golosinas",
       price: 12900,
       unit: "Menta Cristal x 810 g ($12.900) · Miel & Menta x 335 g ($4.940)",
-      image: BASE_DIR + "002_Arcor_cod_129.png",
+      image: BASE_DIR + "02.png",
       offerWeek: "30/11 al 04/12",
       inStock: true,
       variants: [
-        { name: "Menta Cristal x 810 g", code: "129", price: 12900, presentation: "Bolsa 810 g", image: BASE_DIR + "002_Arcor_cod_129.png" },
-        { name: "Miel & Menta x 335 g", code: "129", price: 4940, presentation: "Bolsa 335 g", image: BASE_DIR + "002_Arcor_cod_129.png" }
+        { name: "Menta Cristal x 810 g", code: "129", price: 12900, presentation: "Bolsa 810 g", image: BASE_DIR + "02.png" },
+        { name: "Miel & Menta x 335 g", code: "129", price: 4940, presentation: "Bolsa 335 g", image: BASE_DIR + "02.png" }
       ]
     }
   ];
