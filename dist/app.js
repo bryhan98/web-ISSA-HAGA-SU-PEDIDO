@@ -22,7 +22,7 @@ const PRODUCTS = (window.WEEKLY_OFFERS_20261130 || []).map(p => ({
   )
 }));
 
-const BATCH_LIST=Array.from({length:100},(_,idx)=>window[`CATALOG_PRODUCTS_BATCH${idx+1}`]||[]);
+const BATCH_LIST=Array.from({length:102},(_,idx)=>window[`CATALOG_PRODUCTS_BATCH${idx+1}`]||[]);
 const BATCH1_CATALOG_PRODUCTS=BATCH_LIST[0];
 const BATCH2_CATALOG_PRODUCTS=BATCH_LIST[1];
 const BATCH3_CATALOG_PRODUCTS=BATCH_LIST[2];
