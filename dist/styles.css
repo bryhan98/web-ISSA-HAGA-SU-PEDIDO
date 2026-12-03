@@ -46,3 +46,84 @@
 .privacy-confirmation h2{font-size:23px}.privacy-confirmation p{font-size:14px;color:#4e4942}
 .privacy-confirmation button{min-height:44px;margin:8px 8px 0 0;padding:8px 14px;border:1px solid #d4cdc2;border-radius:6px;background:#fff;color:#171717}
 #confirmClearData{background:#171717;color:#fff}
+
+/* =========================================================
+   ADORNOS NAVIDEÑOS SUTILES (borrar al terminar las fiestas)
+   ========================================================= */
+
+/* 1. Micro-luces cálidas en el borde inferior del header */
+.topbar::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -1px;
+  height: 3px;
+  pointer-events: none;
+  background-image:
+    radial-gradient(circle, rgba(242, 209, 143, 0.85) 1.2px, transparent 1.6px),
+    radial-gradient(circle, rgba(224, 175, 85, 0.45) 1px, transparent 1.4px);
+  background-size: 48px 3px, 72px 3px;
+  background-position: 0 0, 24px 0;
+  opacity: 0.75;
+}
+
+/* 2. Nieve / destellos suaves solo en el hero */
+.hero {
+  position: relative;
+}
+
+.hero > * {
+  position: relative;
+  z-index: 2;
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: -120px 0 0 0;
+  z-index: 1;
+  pointer-events: none;
+  opacity: 0.24;
+  background-image:
+    radial-gradient(circle, rgba(245, 239, 227, 0.9) 1.2px, transparent 1.6px),
+    radial-gradient(circle, rgba(242, 209, 143, 0.85) 1px, transparent 1.5px),
+    radial-gradient(circle, rgba(245, 239, 227, 0.65) 1.5px, transparent 2px);
+  background-size: 140px 140px, 210px 210px, 290px 290px;
+  background-position: 0 0, 40px 60px, 90px 20px;
+  animation: issa-snow 22s linear infinite;
+}
+
+@keyframes issa-snow {
+  from {
+    transform: translateY(0);
+  }
+  to {
+    transform: translateY(140px);
+  }
+}
+
+/* 3. Detalle discreto junto al texto superior del hero */
+.hero-copy .eyebrow::after {
+  content: "· ✦ Felices Fiestas";
+  color: var(--gold-2, #f2d18f);
+  font-weight: 600;
+  letter-spacing: 0.08em;
+}
+
+/* 4. Brillo cálido sutil en el botón del carrito */
+.cart-button {
+  box-shadow: 0 0 18px rgba(224, 175, 85, 0.12);
+}
+
+.cart-button:hover {
+  border-color: rgba(242, 209, 143, 0.55);
+  box-shadow: 0 0 22px rgba(224, 175, 85, 0.22);
+}
+
+/* Respetar preferencia de movimiento reducido */
+@media (prefers-reduced-motion: reduce) {
+  .hero::before {
+    animation: none;
+  }
+}
