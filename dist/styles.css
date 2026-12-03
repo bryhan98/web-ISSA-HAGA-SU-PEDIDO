@@ -51,24 +51,22 @@
    ADORNOS NAVIDEÑOS SUTILES (borrar al terminar las fiestas)
    ========================================================= */
 
-/* 1. Micro-luces cálidas en el borde inferior del header */
+/* 1. Guirnalda de luces cálidas y navideñas debajo del header */
 .topbar::after {
   content: "";
   position: absolute;
   left: 0;
   right: 0;
-  bottom: -1px;
-  height: 3px;
+  bottom: -13px;
+  height: 14px;
   pointer-events: none;
-  background-image:
-    radial-gradient(circle, rgba(242, 209, 143, 0.85) 1.2px, transparent 1.6px),
-    radial-gradient(circle, rgba(224, 175, 85, 0.45) 1px, transparent 1.4px);
-  background-size: 48px 3px, 72px 3px;
-  background-position: 0 0, 24px 0;
-  opacity: 0.75;
+  background-repeat: repeat-x;
+  background-size: 160px 14px;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 160 14' width='160' height='14'%3E%3Cpath d='M0 2 Q40 12 80 2 T160 2' fill='none' stroke='%23e0af55' stroke-opacity='.55' stroke-width='1.2'/%3E%3Ccircle cx='20' cy='6' r='2.5' fill='%23f2d18f'/%3E%3Ccircle cx='40' cy='7' r='2.8' fill='%23c93b3b'/%3E%3Ccircle cx='60' cy='6' r='2.5' fill='%232e7d4f'/%3E%3Ccircle cx='100' cy='6' r='2.5' fill='%23f2d18f'/%3E%3Ccircle cx='120' cy='7' r='2.8' fill='%23c93b3b'/%3E%3Ccircle cx='140' cy='6' r='2.5' fill='%232e7d4f'/%3E%3C/svg%3E");
+  filter: drop-shadow(0 2px 5px rgba(242, 209, 143, 0.35));
 }
 
-/* 2. Nieve / destellos suaves solo en el hero */
+/* 2. Copos de nieve nítidos cayendo suavemente solo en el hero */
 .hero {
   position: relative;
 }
@@ -81,17 +79,13 @@
 .hero::before {
   content: "";
   position: absolute;
-  inset: -120px 0 0 0;
+  inset: -240px 0 0 0;
   z-index: 1;
   pointer-events: none;
-  opacity: 0.24;
-  background-image:
-    radial-gradient(circle, rgba(245, 239, 227, 0.9) 1.2px, transparent 1.6px),
-    radial-gradient(circle, rgba(242, 209, 143, 0.85) 1px, transparent 1.5px),
-    radial-gradient(circle, rgba(245, 239, 227, 0.65) 1.5px, transparent 2px);
-  background-size: 140px 140px, 210px 210px, 290px 290px;
-  background-position: 0 0, 40px 60px, 90px 20px;
-  animation: issa-snow 22s linear infinite;
+  opacity: 0.55;
+  background-size: 240px 240px;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 240 240' width='240' height='240'%3E%3Cg stroke='%23f5efe3' stroke-width='1.2' stroke-linecap='round' opacity='.75'%3E%3Cpath d='M40 33v14M34 36.5l12 7M46 36.5l-12 7'/%3E%3C/g%3E%3Cg stroke='%23f2d18f' stroke-width='1.1' stroke-linecap='round' opacity='.7'%3E%3Cpath d='M160 84v12M155 87l10 6M165 87l-10 6'/%3E%3C/g%3E%3Cg stroke='%23f5efe3' stroke-width='1.2' stroke-linecap='round' opacity='.65'%3E%3Cpath d='M100 168v14M94 171.5l12 7M106 171.5l-12 7'/%3E%3C/g%3E%3Cg stroke='%23f2d18f' stroke-width='1' stroke-linecap='round' opacity='.6'%3E%3Cpath d='M205 190v10M201 192.5l8 5M209 192.5l-8 5'/%3E%3C/g%3E%3Ccircle cx='25' cy='130' r='1.8' fill='%23f5efe3' opacity='.55'/%3E%3Ccircle cx='130' cy='30' r='2' fill='%23f5efe3' opacity='.6'/%3E%3Ccircle cx='215' cy='45' r='1.6' fill='%23f2d18f' opacity='.55'/%3E%3Ccircle cx='70' cy='215' r='2' fill='%23f5efe3' opacity='.5'/%3E%3C/svg%3E");
+  animation: issa-snow 18s linear infinite;
 }
 
 @keyframes issa-snow {
@@ -99,29 +93,34 @@
     transform: translateY(0);
   }
   to {
-    transform: translateY(140px);
+    transform: translateY(240px);
   }
 }
 
-/* 3. Detalle discreto junto al texto superior del hero */
+/* 3. Etiqueta festiva elegante junto al texto superior */
 .hero-copy .eyebrow::after {
-  content: "· ✦ Felices Fiestas";
+  content: "✦ Felices Fiestas";
+  padding: 4px 10px;
+  border: 1px solid rgba(224, 175, 85, 0.45);
+  border-radius: 999px;
+  background: linear-gradient(135deg, rgba(139, 30, 40, 0.55), rgba(24, 62, 40, 0.55));
   color: var(--gold-2, #f2d18f);
-  font-weight: 600;
-  letter-spacing: 0.08em;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
 }
 
-/* 4. Brillo cálido sutil en el botón del carrito */
+/* 4. Toque festivo sutil en el botón del carrito */
 .cart-button {
-  box-shadow: 0 0 18px rgba(224, 175, 85, 0.12);
+  border-color: rgba(224, 175, 85, 0.45);
+  box-shadow: 0 0 18px rgba(224, 175, 85, 0.16);
 }
 
 .cart-button:hover {
-  border-color: rgba(242, 209, 143, 0.55);
-  box-shadow: 0 0 22px rgba(224, 175, 85, 0.22);
+  border-color: rgba(242, 209, 143, 0.75);
+  box-shadow: 0 0 24px rgba(224, 175, 85, 0.28);
 }
 
-/* Respetar preferencia de movimiento reducido */
 @media (prefers-reduced-motion: reduce) {
   .hero::before {
     animation: none;
