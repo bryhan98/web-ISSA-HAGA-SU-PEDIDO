@@ -1,6 +1,6 @@
 const WHATSAPP_NUMBER = '5491168259465';
-const OFFERS_FOLDER = 'assets/offers-20261130';
-const PRODUCTS = (window.WEEKLY_OFFERS_20261130 || []).map(p => ({
+const OFFERS_FOLDER = 'assets/offers-20261207';
+const PRODUCTS = (window.WEEKLY_OFFERS_20261207 || []).map(p => ({
   ...p,
   code: p.code || (String(p.id || '').startsWith('oferta-') ? '—' : p.id),
   price: Number(p.price) || 0,
