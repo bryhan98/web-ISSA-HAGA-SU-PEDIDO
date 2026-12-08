@@ -71,6 +71,23 @@
     });
   }
 
+  // Corregir códigos invertidos en Baggio 200 ml (0063 = Manzana 200 ml SIN STOCK, 0062 = Multifruta 200 ml CON STOCK)
+  const baggio200 = allProducts.find(p => p.id === "catalog-baggio-200");
+  if (baggio200 && Array.isArray(baggio200.variants)) {
+    for (const v of baggio200.variants) {
+      if (v.code === "0063" && /multifruta/i.test(v.name || "")) v.code = "0062";
+      else if (v.code === "0062" && /manzana/i.test(v.name || "")) v.code = "0063";
+    }
+    baggio200.codes = baggio200.variants.map(v => v.code);
+  }
+
+  // Corregir imagen y limpiar coverImages viejas de Velas largas en Yummy Gomitas Croack (283)
+  const croack = allProducts.find(p => p.id === "catalog-pdf-283");
+  if (croack) {
+    croack.image = "assets/catalog/variants/yummy-croack-500g-individual-20261013.png";
+    delete croack.coverImages;
+  }
+
   // Aplicar precios y stock actualizados a todos los batches (1..100 + 102)
   for (const list of [...allBatches, batch102]) {
     for (const p of list) {
