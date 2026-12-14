@@ -88,6 +88,13 @@
     delete croack.coverImages;
   }
 
+  // Corregir foto de Galletitas La Providencia x 3 (189) que tenía la foto de Mediatarde
+  const providencia = allProducts.find(p => p.id === "catalog-pdf-189" || p.code === "189");
+  if (providencia) {
+    providencia.image = "assets/catalog/galletitas-la-providencia-x3.webp";
+    delete providencia.coverImages;
+  }
+
   // Corregir imágenes y limpiar coverImages viejas en Nucita Bicolor (160) y Nucita Frutilla (0200)
   const nucitaBicolor = allProducts.find(p => p.id === "catalog-pdf-160" || p.code === "160");
   if (nucitaBicolor) {
@@ -102,6 +109,42 @@
     nucitaFrutilla.unit = "Display x 48 unidades";
     nucitaFrutilla.image = "assets/catalog/variants/nucita-frutilla-corregida-20261013.png";
     delete nucitaFrutilla.coverImages;
+  }
+
+  // El código 494 pasó en el PDF del 14/12 a Tocoñato Pepas c/Chips 400 g ($1.460);
+  // mantener Pan Dulce Fantoche con Frutas en Sin stock ($3.990) y mover el código 494 a Tocoñato Pepas.
+  const panFantoche = allProducts.find(p => p.id === "catalog-fantoche-pan-dulce-frutas");
+  if (panFantoche) {
+    panFantoche.code = "";
+    panFantoche.codes = [];
+    panFantoche.price = 3990;
+    panFantoche.inStock = false;
+  }
+  const toconato = allProducts.find(p => p.id === "catalog-toconato-pepas");
+  if (toconato && !toconato.codes.includes("494")) {
+    toconato.name = "Tocoñato Pepas";
+    toconato.code = "";
+    toconato.codes = ["0562", "494"];
+    toconato.variants = [
+      {
+        name: "Membrillo 400 g",
+        code: "0562",
+        price: 1140,
+        presentation: "Bolsa 400 g · bulto x 12",
+        image: toconato.image,
+        inStock: true
+      },
+      {
+        name: "Con chips de chocolate 400 g",
+        code: "494",
+        price: 1460,
+        presentation: "Paquete 400 g · caja x 12",
+        image: "assets/offers-20261214/52.jpg",
+        inStock: true
+      }
+    ];
+    toconato.skuCount = toconato.variants.length;
+    toconato.unit = `${toconato.skuCount} opciones disponibles`;
   }
 
   // Aplicar precios y stock actualizados a todos los batches (1..100 + 102)
