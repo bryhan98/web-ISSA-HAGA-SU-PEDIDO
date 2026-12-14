@@ -1,11 +1,11 @@
 // Ofertas semanales válidas del 14/12 al 19/12 inclusive (63 placas).
-// Carpeta de imágenes: assets/offers-20261214/ (01 a 63).
+// Carpeta de imágenes: assets/offers-20261214/ (01 a 63 + variants/).
 (() => {
   const BASE_DIR = "assets/offers-20261214/";
 
   const weeklyOffers = [
   {
-    "id": "oferta-20261207-01",
+    "id": "oferta-20261214-01",
     "code": "arroz-dos-hermanos",
     "codes": [
       "arroz-dos-hermanos"
@@ -23,26 +23,26 @@
         "code": "arroz-dos-hermanos",
         "price": 8500,
         "presentation": "Pack x 10 un (500 g)",
-        "image": BASE_DIR + "01.jpg"
+        "image": BASE_DIR + "variants/01-1.jpg"
       },
       {
         "name": "Largo Fino 10 x 1 kg (C/U $1.530)",
         "code": "arroz-dos-hermanos",
         "price": 15300,
         "presentation": "Pack x 10 un (1 kg)",
-        "image": BASE_DIR + "01.jpg"
+        "image": BASE_DIR + "variants/01-2.jpg"
       },
       {
         "name": "Parboil No Se Pasa 10 x 500 g (C/U $950)",
         "code": "arroz-dos-hermanos",
         "price": 9500,
         "presentation": "Pack x 10 un (500 g)",
-        "image": BASE_DIR + "01.jpg"
+        "image": BASE_DIR + "variants/01-3.jpg"
       }
     ]
   },
   {
-    "id": "oferta-20261207-02",
+    "id": "oferta-20261214-02",
     "code": "caramelos-arcor",
     "codes": [
       "caramelos-arcor"
@@ -60,19 +60,19 @@
         "code": "caramelos-arcor",
         "price": 12900,
         "presentation": "Bolsa 810 g",
-        "image": BASE_DIR + "02.jpg"
+        "image": BASE_DIR + "variants/02-1.jpg"
       },
       {
         "name": "Miel & Menta x 335 g",
         "code": "caramelos-arcor",
         "price": 4940,
         "presentation": "Bolsa 335 g",
-        "image": BASE_DIR + "02.jpg"
+        "image": BASE_DIR + "variants/02-2.jpg"
       }
     ]
   },
   {
-    "id": "oferta-20261207-03",
+    "id": "oferta-20261214-03",
     "code": "saladix-horneados-tira-x-6-un-40-g",
     "codes": [
       "saladix-horneados-tira-x-6-un-40-g"
@@ -90,19 +90,19 @@
         "code": "saladix-horneados-tira-x-6-un-40-g",
         "price": 4900,
         "presentation": "Tira x 6 un",
-        "image": BASE_DIR + "03.jpg"
+        "image": BASE_DIR + "variants/03-1.jpg"
       },
       {
         "name": "Pizza x 40 g (Tira x 6 un)",
         "code": "saladix-horneados-tira-x-6-un-40-g",
         "price": 4900,
         "presentation": "Tira x 6 un",
-        "image": BASE_DIR + "03.jpg"
+        "image": BASE_DIR + "variants/03-2.jpg"
       }
     ]
   },
   {
-    "id": "oferta-20261207-04",
+    "id": "oferta-20261214-04",
     "code": "misky-gomas-dientitos-x-500-g",
     "codes": [
       "misky-gomas-dientitos-x-500-g"
@@ -116,7 +116,7 @@
     "inStock": true
   },
   {
-    "id": "oferta-20261207-05",
+    "id": "oferta-20261214-05",
     "code": "misky-gomitas-x-1-kg",
     "codes": [
       "misky-gomitas-x-1-kg"
@@ -134,26 +134,26 @@
         "code": "misky-gomitas-x-1-kg",
         "price": 9900,
         "presentation": "Bolsa 1 kg",
-        "image": BASE_DIR + "05.jpg"
+        "image": BASE_DIR + "variants/05-1.jpg"
       },
       {
         "name": "Fantasía x 1 kg",
         "code": "misky-gomitas-x-1-kg",
         "price": 9900,
         "presentation": "Bolsa 1 kg",
-        "image": BASE_DIR + "05.jpg"
+        "image": BASE_DIR + "variants/05-2.jpg"
       },
       {
         "name": "Jelly Roll Frutal x 1 kg",
         "code": "misky-gomitas-x-1-kg",
         "price": 9900,
         "presentation": "Bolsa 1 kg",
-        "image": BASE_DIR + "05.jpg"
+        "image": BASE_DIR + "variants/05-3.jpg"
       }
     ]
   },
   {
-    "id": "oferta-20261207-06",
+    "id": "oferta-20261214-06",
     "code": "bull-dog-pastillas-x-12-un-30-g",
     "codes": [
       "bull-dog-pastillas-x-12-un-30-g"
@@ -171,47 +171,47 @@
         "code": "bull-dog-pastillas-x-12-un-30-g",
         "price": 4680,
         "presentation": "Pack x 12 un",
-        "image": BASE_DIR + "06.jpg"
+        "image": BASE_DIR + "variants/06-1.jpg"
       },
       {
         "name": "Uva / Mandarina x 12 un",
         "code": "bull-dog-pastillas-x-12-un-30-g",
         "price": 4680,
         "presentation": "Pack x 12 un",
-        "image": BASE_DIR + "06.jpg"
+        "image": BASE_DIR + "variants/06-2.jpg"
       },
       {
         "name": "Uva x 12 un",
         "code": "bull-dog-pastillas-x-12-un-30-g",
         "price": 4680,
         "presentation": "Pack x 12 un",
-        "image": BASE_DIR + "06.jpg"
+        "image": BASE_DIR + "variants/06-3.jpg"
       },
       {
         "name": "Tutti / Limón x 12 un",
         "code": "bull-dog-pastillas-x-12-un-30-g",
         "price": 4680,
         "presentation": "Pack x 12 un",
-        "image": BASE_DIR + "06.jpg"
+        "image": BASE_DIR + "variants/06-4.jpg"
       },
       {
         "name": "Sandía x 12 un",
         "code": "bull-dog-pastillas-x-12-un-30-g",
         "price": 4680,
         "presentation": "Pack x 12 un",
-        "image": BASE_DIR + "06.jpg"
+        "image": BASE_DIR + "variants/06-5.jpg"
       },
       {
         "name": "Sandía / Manzana x 12 un",
         "code": "bull-dog-pastillas-x-12-un-30-g",
         "price": 4680,
         "presentation": "Pack x 12 un",
-        "image": BASE_DIR + "06.jpg"
+        "image": BASE_DIR + "variants/06-6.jpg"
       }
     ]
   },
   {
-    "id": "oferta-20261207-07",
+    "id": "oferta-20261214-07",
     "code": "yummy-croack-xl-aireado-x-24-un-20-g",
     "codes": [
       "yummy-croack-xl-aireado-x-24-un-20-g"
@@ -225,7 +225,7 @@
     "inStock": true
   },
   {
-    "id": "oferta-20261207-08",
+    "id": "oferta-20261214-08",
     "code": "espirales-buho-repelente-mosquitos",
     "codes": [
       "espirales-buho-repelente-mosquitos"
@@ -243,19 +243,19 @@
         "code": "espirales-buho-repelente-mosquitos",
         "price": 1690,
         "presentation": "Paquete x 12 un",
-        "image": BASE_DIR + "08.jpg"
+        "image": BASE_DIR + "variants/08-1.jpg"
       },
       {
         "name": "Tradicional x 4 un (50 g)",
         "code": "espirales-buho-repelente-mosquitos",
         "price": 620,
         "presentation": "Paquete x 4 un",
-        "image": BASE_DIR + "08.jpg"
+        "image": BASE_DIR + "variants/08-2.jpg"
       }
     ]
   },
   {
-    "id": "oferta-20261207-09",
+    "id": "oferta-20261214-09",
     "code": "encendedores-fuegolandia-x-25-un",
     "codes": [
       "encendedores-fuegolandia-x-25-un"
@@ -269,7 +269,7 @@
     "inStock": true
   },
   {
-    "id": "oferta-20261207-12",
+    "id": "oferta-20261214-10",
     "code": "cubanitos-oblita-nougat-x-48-un",
     "codes": [
       "cubanitos-oblita-nougat-x-48-un"
@@ -283,7 +283,7 @@
     "inStock": true
   },
   {
-    "id": "oferta-20261207-13",
+    "id": "oferta-20261214-11",
     "code": "cubanitos-oblita-marroc-x-48-un",
     "codes": [
       "cubanitos-oblita-marroc-x-48-un"
@@ -297,7 +297,7 @@
     "inStock": true
   },
   {
-    "id": "oferta-20261207-14",
+    "id": "oferta-20261214-12",
     "code": "masticable-frutomila-relleno-x-500-g",
     "codes": [
       "masticable-frutomila-relleno-x-500-g"
@@ -311,7 +311,7 @@
     "inStock": true
   },
   {
-    "id": "oferta-20261207-15",
+    "id": "oferta-20261214-13",
     "code": "tnt-sour-blocks-cubos-acidos-x-250-g",
     "codes": [
       "tnt-sour-blocks-cubos-acidos-x-250-g"
@@ -325,7 +325,7 @@
     "inStock": true
   },
   {
-    "id": "oferta-20261207-16",
+    "id": "oferta-20261214-14",
     "code": "chicle-rompe-muelas-x-50-un",
     "codes": [
       "chicle-rompe-muelas-x-50-un"
@@ -339,7 +339,7 @@
     "inStock": true
   },
   {
-    "id": "oferta-20261207-17",
+    "id": "oferta-20261214-15",
     "code": "galletitas-turimar-surtidas-x-170-g",
     "codes": [
       "galletitas-turimar-surtidas-x-170-g"
@@ -353,7 +353,7 @@
     "inStock": true
   },
   {
-    "id": "oferta-20261207-19",
+    "id": "oferta-20261214-16",
     "code": "fierita-chicle-globo-x-100-un",
     "codes": [
       "fierita-chicle-globo-x-100-un"
@@ -371,40 +371,40 @@
         "code": "fierita-chicle-globo-x-100-un",
         "price": 3500,
         "presentation": "Caja x 100 un",
-        "image": BASE_DIR + "16.jpg"
+        "image": BASE_DIR + "variants/16-1.jpg"
       },
       {
         "name": "Uva x 100 un",
         "code": "fierita-chicle-globo-x-100-un",
         "price": 3500,
         "presentation": "Caja x 100 un",
-        "image": BASE_DIR + "16.jpg"
+        "image": BASE_DIR + "variants/16-2.jpg"
       },
       {
         "name": "Banana x 100 un",
         "code": "fierita-chicle-globo-x-100-un",
         "price": 3500,
         "presentation": "Caja x 100 un",
-        "image": BASE_DIR + "16.jpg"
+        "image": BASE_DIR + "variants/16-3.jpg"
       },
       {
         "name": "Tutti Frutti x 100 un",
         "code": "fierita-chicle-globo-x-100-un",
         "price": 3500,
         "presentation": "Caja x 100 un",
-        "image": BASE_DIR + "16.jpg"
+        "image": BASE_DIR + "variants/16-4.jpg"
       },
       {
         "name": "Frutilla x 100 un",
         "code": "fierita-chicle-globo-x-100-un",
         "price": 3500,
         "presentation": "Caja x 100 un",
-        "image": BASE_DIR + "16.jpg"
+        "image": BASE_DIR + "variants/16-5.jpg"
       }
     ]
   },
   {
-    "id": "oferta-20261207-21",
+    "id": "oferta-20261214-17",
     "code": "open-candy-pinballs-masticable-x-200-un",
     "codes": [
       "open-candy-pinballs-masticable-x-200-un"
@@ -418,7 +418,7 @@
     "inStock": true
   },
   {
-    "id": "oferta-20261207-22",
+    "id": "oferta-20261214-18",
     "code": "fierita-chicle-relleno-maestros-del-terr",
     "codes": [
       "fierita-chicle-relleno-maestros-del-terr"
@@ -432,7 +432,7 @@
     "inStock": true
   },
   {
-    "id": "oferta-20261207-23",
+    "id": "oferta-20261214-19",
     "code": "fierita-chupetin-super-tattoo-x-50-un",
     "codes": [
       "fierita-chupetin-super-tattoo-x-50-un"
@@ -450,19 +450,19 @@
         "code": "fierita-chupetin-super-tattoo-x-50-un",
         "price": 6800,
         "presentation": "Caja x 50 un",
-        "image": BASE_DIR + "19.jpg"
+        "image": BASE_DIR + "variants/19-1.jpg"
       },
       {
         "name": "Frutilla x 50 un",
         "code": "fierita-chupetin-super-tattoo-x-50-un",
         "price": 6800,
         "presentation": "Caja x 50 un",
-        "image": BASE_DIR + "19.jpg"
+        "image": BASE_DIR + "variants/19-2.jpg"
       }
     ]
   },
   {
-    "id": "oferta-20261207-24",
+    "id": "oferta-20261214-20",
     "code": "estrellitas-frutales-open-candy-x-100-un",
     "codes": [
       "estrellitas-frutales-open-candy-x-100-un"
@@ -476,7 +476,7 @@
     "inStock": true
   },
   {
-    "id": "oferta-20261207-26",
+    "id": "oferta-20261214-21",
     "code": "monedas-de-chocolate-bel-estuche-x-100-u",
     "codes": [
       "monedas-de-chocolate-bel-estuche-x-100-u"
@@ -490,7 +490,7 @@
     "inStock": true
   },
   {
-    "id": "oferta-20261207-28",
+    "id": "oferta-20261214-22",
     "code": "turimar-galleta-con-chips-x-150-g",
     "codes": [
       "turimar-galleta-con-chips-x-150-g"
@@ -504,7 +504,7 @@
     "inStock": true
   },
   {
-    "id": "oferta-20261207-30",
+    "id": "oferta-20261214-23",
     "code": "jabon-puloil-en-pan-x-150-g",
     "codes": [
       "jabon-puloil-en-pan-x-150-g"
@@ -518,7 +518,7 @@
     "inStock": true
   },
   {
-    "id": "oferta-20261207-31",
+    "id": "oferta-20261214-24",
     "code": "solitas-galletitas-x-400-g-caja-x-10-un",
     "codes": [
       "solitas-galletitas-x-400-g-caja-x-10-un"
@@ -536,19 +536,19 @@
         "code": "solitas-galletitas-x-400-g-caja-x-10-un",
         "price": 18000,
         "presentation": "Caja x 10 un",
-        "image": BASE_DIR + "24.jpg"
+        "image": BASE_DIR + "variants/24-1.jpg"
       },
       {
         "name": "Dulces Números con Confites x 400 g (Caja x 10 un)",
         "code": "solitas-galletitas-x-400-g-caja-x-10-un",
         "price": 18000,
         "presentation": "Caja x 10 un",
-        "image": BASE_DIR + "24.jpg"
+        "image": BASE_DIR + "variants/24-2.jpg"
       }
     ]
   },
   {
-    "id": "oferta-20261207-32",
+    "id": "oferta-20261214-25",
     "code": "zupay-obleas-x-100-g",
     "codes": [
       "zupay-obleas-x-100-g"
@@ -566,26 +566,26 @@
         "code": "zupay-obleas-x-100-g",
         "price": 599,
         "presentation": "Paquete 100 g",
-        "image": BASE_DIR + "25.jpg"
+        "image": BASE_DIR + "variants/25-1.jpg"
       },
       {
         "name": "Chocolate x 100 g",
         "code": "zupay-obleas-x-100-g",
         "price": 599,
         "presentation": "Paquete 100 g",
-        "image": BASE_DIR + "25.jpg"
+        "image": BASE_DIR + "variants/25-2.jpg"
       },
       {
         "name": "Vainilla x 100 g",
         "code": "zupay-obleas-x-100-g",
         "price": 599,
         "presentation": "Paquete 100 g",
-        "image": BASE_DIR + "25.jpg"
+        "image": BASE_DIR + "variants/25-3.jpg"
       }
     ]
   },
   {
-    "id": "oferta-20261207-33",
+    "id": "oferta-20261214-26",
     "code": "chupetin-lheritier-pelotitas-x-50-un",
     "codes": [
       "chupetin-lheritier-pelotitas-x-50-un"
@@ -603,19 +603,19 @@
         "code": "chupetin-lheritier-pelotitas-x-50-un",
         "price": 2600,
         "presentation": "Bolsa 450 g",
-        "image": BASE_DIR + "26.jpg"
+        "image": BASE_DIR + "variants/26-1.jpg"
       },
       {
         "name": "Dulce de Leche x 50 un",
         "code": "chupetin-lheritier-pelotitas-x-50-un",
         "price": 2600,
         "presentation": "Bolsa 450 g",
-        "image": BASE_DIR + "26.jpg"
+        "image": BASE_DIR + "variants/26-2.jpg"
       }
     ]
   },
   {
-    "id": "oferta-20261207-36",
+    "id": "oferta-20261214-27",
     "code": "tosti-galleta-de-arroz-x-110-g-caja-x-12",
     "codes": [
       "tosti-galleta-de-arroz-x-110-g-caja-x-12"
@@ -629,7 +629,7 @@
     "inStock": true
   },
   {
-    "id": "oferta-20261207-37",
+    "id": "oferta-20261214-28",
     "code": "tosti-tostadas-clasicas-x-200-g-caja-x-1",
     "codes": [
       "tosti-tostadas-clasicas-x-200-g-caja-x-1"
@@ -643,7 +643,7 @@
     "inStock": true
   },
   {
-    "id": "oferta-20261207-38",
+    "id": "oferta-20261214-29",
     "code": "cilo-galletita-lenguitas-x-400-g",
     "codes": [
       "cilo-galletita-lenguitas-x-400-g"
@@ -657,7 +657,7 @@
     "inStock": true
   },
   {
-    "id": "oferta-20261207-39",
+    "id": "oferta-20261214-30",
     "code": "cilo-galletita-x-300-g",
     "codes": [
       "cilo-galletita-x-300-g"
@@ -675,19 +675,19 @@
         "code": "cilo-galletita-x-300-g",
         "price": 1540,
         "presentation": "Paquete 300 g",
-        "image": BASE_DIR + "30.jpg"
+        "image": BASE_DIR + "variants/30-1.jpg"
       },
       {
         "name": "Topings x 300 g",
         "code": "cilo-galletita-x-300-g",
         "price": 1540,
         "presentation": "Paquete 300 g",
-        "image": BASE_DIR + "30.jpg"
+        "image": BASE_DIR + "variants/30-2.jpg"
       }
     ]
   },
   {
-    "id": "oferta-20261207-43",
+    "id": "oferta-20261214-31",
     "code": "yerba-don-arregui-x-500-g-pack-x-12-un",
     "codes": [
       "yerba-don-arregui-x-500-g-pack-x-12-un"
@@ -705,33 +705,33 @@
         "code": "yerba-don-arregui-x-500-g-pack-x-12-un",
         "price": 18300,
         "presentation": "Pack x 12 un",
-        "image": BASE_DIR + "31.jpg"
+        "image": BASE_DIR + "variants/31-1.jpg"
       },
       {
         "name": "Burrito x 500 g (Pack x 12 un)",
         "code": "yerba-don-arregui-x-500-g-pack-x-12-un",
         "price": 18300,
         "presentation": "Pack x 12 un",
-        "image": BASE_DIR + "31.jpg"
+        "image": BASE_DIR + "variants/31-2.jpg"
       },
       {
         "name": "Menta x 500 g (Pack x 12 un)",
         "code": "yerba-don-arregui-x-500-g-pack-x-12-un",
         "price": 18300,
         "presentation": "Pack x 12 un",
-        "image": BASE_DIR + "31.jpg"
+        "image": BASE_DIR + "variants/31-3.jpg"
       },
       {
         "name": "Té Verde, Poleo y Burrito x 500 g (Pack x 12 un)",
         "code": "yerba-don-arregui-x-500-g-pack-x-12-un",
         "price": 18300,
         "presentation": "Pack x 12 un",
-        "image": BASE_DIR + "31.jpg"
+        "image": BASE_DIR + "variants/31-4.jpg"
       }
     ]
   },
   {
-    "id": "oferta-20261207-46",
+    "id": "oferta-20261214-32",
     "code": "mediatarde-clasica-x-3-tripack-caja-x-14",
     "codes": [
       "mediatarde-clasica-x-3-tripack-caja-x-14"
@@ -745,7 +745,7 @@
     "inStock": true
   },
   {
-    "id": "oferta-20261207-47",
+    "id": "oferta-20261214-33",
     "code": "mediatarde-sandwich-tripack-caja-x-16-un",
     "codes": [
       "mediatarde-sandwich-tripack-caja-x-16-un"
@@ -759,7 +759,7 @@
     "inStock": true
   },
   {
-    "id": "oferta-20261207-48",
+    "id": "oferta-20261214-34",
     "code": "misky-rollo-surtido-x-12-un",
     "codes": [
       "misky-rollo-surtido-x-12-un"
@@ -773,7 +773,7 @@
     "inStock": true
   },
   {
-    "id": "oferta-20261207-49",
+    "id": "oferta-20261214-35",
     "code": "masticable-misky-surtidos-x-800-g",
     "codes": [
       "masticable-misky-surtidos-x-800-g"
@@ -787,7 +787,7 @@
     "inStock": true
   },
   {
-    "id": "oferta-20261207-50",
+    "id": "oferta-20261214-36",
     "code": "pan-dulce-don-satur-con-frutas-x-400-g-c",
     "codes": [
       "pan-dulce-don-satur-con-frutas-x-400-g-c"
@@ -801,7 +801,7 @@
     "inStock": true
   },
   {
-    "id": "oferta-20261207-51",
+    "id": "oferta-20261214-37",
     "code": "pan-dulce-don-satur-con-chips-x-400-g-ca",
     "codes": [
       "pan-dulce-don-satur-con-chips-x-400-g-ca"
@@ -815,7 +815,7 @@
     "inStock": true
   },
   {
-    "id": "oferta-20261207-53",
+    "id": "oferta-20261214-38",
     "code": "mantecol-clasico-x-111-g",
     "codes": [
       "mantecol-clasico-x-111-g"
@@ -829,7 +829,7 @@
     "inStock": true
   },
   {
-    "id": "oferta-20261207-54",
+    "id": "oferta-20261214-39",
     "code": "mantecol-clasico-display",
     "codes": [
       "mantecol-clasico-display"
@@ -847,19 +847,19 @@
         "code": "mantecol-clasico-display",
         "price": 15120,
         "presentation": "Display x 12 un",
-        "image": BASE_DIR + "39.jpg"
+        "image": BASE_DIR + "variants/39-1.jpg"
       },
       {
         "name": "Display 9 un x 64 g (C/U $1.480)",
         "code": "mantecol-clasico-display",
         "price": 13320,
         "presentation": "Display x 9 un",
-        "image": BASE_DIR + "39.jpg"
+        "image": BASE_DIR + "variants/39-2.jpg"
       }
     ]
   },
   {
-    "id": "oferta-20261207-55",
+    "id": "oferta-20261214-40",
     "code": "jugo-rinde-dos",
     "codes": [
       "jugo-rinde-dos"
@@ -877,89 +877,89 @@
         "code": "jugo-rinde-dos",
         "price": 5400,
         "presentation": "Pack x 10 un",
-        "image": BASE_DIR + "40.jpg"
+        "image": BASE_DIR + "variants/40-1.jpg"
       },
       {
         "name": "Naranja / Durazno",
         "code": "jugo-rinde-dos",
         "price": 5400,
         "presentation": "Pack x 10 un",
-        "image": BASE_DIR + "40.jpg"
+        "image": BASE_DIR + "variants/40-2.jpg"
       },
       {
         "name": "Frutilla",
         "code": "jugo-rinde-dos",
         "price": 5400,
         "presentation": "Pack x 10 un",
-        "image": BASE_DIR + "40.jpg"
+        "image": BASE_DIR + "variants/40-3.jpg"
       },
       {
         "name": "Ananá",
         "code": "jugo-rinde-dos",
         "price": 5400,
         "presentation": "Pack x 10 un",
-        "image": BASE_DIR + "40.jpg"
+        "image": BASE_DIR + "variants/40-4.jpg"
       },
       {
         "name": "Pomelo Rosado",
         "code": "jugo-rinde-dos",
         "price": 5400,
         "presentation": "Pack x 10 un",
-        "image": BASE_DIR + "40.jpg"
+        "image": BASE_DIR + "variants/40-5.jpg"
       },
       {
         "name": "Pera",
         "code": "jugo-rinde-dos",
         "price": 5400,
         "presentation": "Pack x 10 un",
-        "image": BASE_DIR + "40.jpg"
+        "image": BASE_DIR + "variants/40-6.jpg"
       },
       {
         "name": "Mix Frutal",
         "code": "jugo-rinde-dos",
         "price": 5400,
         "presentation": "Pack x 10 un",
-        "image": BASE_DIR + "40.jpg"
+        "image": BASE_DIR + "variants/40-7.jpg"
       },
       {
         "name": "Naranja / Mango",
         "code": "jugo-rinde-dos",
         "price": 5400,
         "presentation": "Pack x 10 un",
-        "image": BASE_DIR + "40.jpg"
+        "image": BASE_DIR + "variants/40-8.jpg"
       },
       {
         "name": "Limón",
         "code": "jugo-rinde-dos",
         "price": 5400,
         "presentation": "Pack x 10 un",
-        "image": BASE_DIR + "40.jpg"
+        "image": BASE_DIR + "variants/40-9.jpg"
       },
       {
         "name": "Durazno",
         "code": "jugo-rinde-dos",
         "price": 5400,
         "presentation": "Pack x 10 un",
-        "image": BASE_DIR + "40.jpg"
+        "image": BASE_DIR + "variants/40-10.jpg"
       },
       {
         "name": "Naranja",
         "code": "jugo-rinde-dos",
         "price": 5400,
         "presentation": "Pack x 10 un",
-        "image": BASE_DIR + "40.jpg"
+        "image": BASE_DIR + "variants/40-11.jpg"
       },
       {
         "name": "Manzana",
         "code": "jugo-rinde-dos",
         "price": 5400,
         "presentation": "Pack x 10 un",
-        "image": BASE_DIR + "40.jpg"
+        "image": BASE_DIR + "variants/40-12.jpg"
       }
     ]
   },
   {
-    "id": "oferta-20261207-56",
+    "id": "oferta-20261214-41",
     "code": "chupetin-lheritier-boca-y-river-x-24-un",
     "codes": [
       "chupetin-lheritier-boca-y-river-x-24-un"
@@ -977,19 +977,19 @@
         "code": "chupetin-lheritier-boca-y-river-x-24-un",
         "price": 3792,
         "presentation": "Bolsa x 24 un",
-        "image": BASE_DIR + "41.jpg"
+        "image": BASE_DIR + "variants/41-1.jpg"
       },
       {
         "name": "River Plate (CARP) x 24 un",
         "code": "chupetin-lheritier-boca-y-river-x-24-un",
         "price": 3792,
         "presentation": "Bolsa x 24 un",
-        "image": BASE_DIR + "41.jpg"
+        "image": BASE_DIR + "variants/41-2.jpg"
       }
     ]
   },
   {
-    "id": "oferta-20261207-57",
+    "id": "oferta-20261214-42",
     "code": "saladix-estuche-6-un-x-100-g-90-g",
     "codes": [
       "saladix-estuche-6-un-x-100-g-90-g"
@@ -1007,33 +1007,33 @@
         "code": "saladix-estuche-6-un-x-100-g-90-g",
         "price": 10800,
         "presentation": "Pack x 6 un",
-        "image": BASE_DIR + "42.jpg"
+        "image": BASE_DIR + "variants/42-1.jpg"
       },
       {
         "name": "Jamón x 100 g (Pack x 6 un)",
         "code": "saladix-estuche-6-un-x-100-g-90-g",
         "price": 10800,
         "presentation": "Pack x 6 un",
-        "image": BASE_DIR + "42.jpg"
+        "image": BASE_DIR + "variants/42-2.jpg"
       },
       {
         "name": "Calabreza x 100 g (Pack x 6 un)",
         "code": "saladix-estuche-6-un-x-100-g-90-g",
         "price": 10800,
         "presentation": "Pack x 6 un",
-        "image": BASE_DIR + "42.jpg"
+        "image": BASE_DIR + "variants/42-3.jpg"
       },
       {
         "name": "Cheddar x 90 g (Pack x 6 un)",
         "code": "saladix-estuche-6-un-x-100-g-90-g",
         "price": 10800,
         "presentation": "Pack x 6 un",
-        "image": BASE_DIR + "42.jpg"
+        "image": BASE_DIR + "variants/42-4.jpg"
       }
     ]
   },
   {
-    "id": "oferta-20261207-58",
+    "id": "oferta-20261214-43",
     "code": "yerba-verdeflor-x-500-g",
     "codes": [
       "yerba-verdeflor-x-500-g"
@@ -1051,26 +1051,26 @@
         "code": "yerba-verdeflor-x-500-g",
         "price": 1890,
         "presentation": "Paquete 500 g",
-        "image": BASE_DIR + "43.jpg"
+        "image": BASE_DIR + "variants/43-1.jpg"
       },
       {
         "name": "Manzanilla x 500 g",
         "code": "yerba-verdeflor-x-500-g",
         "price": 1890,
         "presentation": "Paquete 500 g",
-        "image": BASE_DIR + "43.jpg"
+        "image": BASE_DIR + "variants/43-2.jpg"
       },
       {
         "name": "Boldo x 500 g",
         "code": "yerba-verdeflor-x-500-g",
         "price": 1890,
         "presentation": "Paquete 500 g",
-        "image": BASE_DIR + "43.jpg"
+        "image": BASE_DIR + "variants/43-3.jpg"
       }
     ]
   },
   {
-    "id": "oferta-20261207-59",
+    "id": "oferta-20261214-44",
     "code": "yummy-rollo-surtido-x-12-un",
     "codes": [
       "yummy-rollo-surtido-x-12-un"
@@ -1084,7 +1084,7 @@
     "inStock": true
   },
   {
-    "id": "oferta-20261207-60",
+    "id": "oferta-20261214-45",
     "code": "solitas-galletitas-legendarias-x-500-g-c",
     "codes": [
       "solitas-galletitas-legendarias-x-500-g-c"
@@ -1098,7 +1098,7 @@
     "inStock": true
   },
   {
-    "id": "oferta-20261207-61",
+    "id": "oferta-20261214-46",
     "code": "solitas-galletitas-aritos-glaseados-x-50",
     "codes": [
       "solitas-galletitas-aritos-glaseados-x-50"
@@ -1112,7 +1112,7 @@
     "inStock": true
   },
   {
-    "id": "oferta-20261207-62",
+    "id": "oferta-20261214-47",
     "code": "solitas-galletitas-surtisol-surtidas-x-5",
     "codes": [
       "solitas-galletitas-surtisol-surtidas-x-5"
@@ -1126,7 +1126,7 @@
     "inStock": true
   },
   {
-    "id": "oferta-20261207-63",
+    "id": "oferta-20261214-48",
     "code": "solitas-galletitas-frutilla-x-500-g-caja",
     "codes": [
       "solitas-galletitas-frutilla-x-500-g-caja"
@@ -1140,7 +1140,7 @@
     "inStock": true
   },
   {
-    "id": "oferta-20261207-64",
+    "id": "oferta-20261214-49",
     "code": "solitas-galletitas-pensamientos-x-500-g-",
     "codes": [
       "solitas-galletitas-pensamientos-x-500-g-"
@@ -1154,7 +1154,7 @@
     "inStock": true
   },
   {
-    "id": "oferta-20261207-65",
+    "id": "oferta-20261214-50",
     "code": "solitas-galletitas-colmenas-x-500-g-caja",
     "codes": [
       "solitas-galletitas-colmenas-x-500-g-caja"
@@ -1168,7 +1168,7 @@
     "inStock": true
   },
   {
-    "id": "oferta-20261207-66",
+    "id": "oferta-20261214-51",
     "code": "solitas-chirolas-con-chips-x-400-g-caja-",
     "codes": [
       "solitas-chirolas-con-chips-x-400-g-caja-"
@@ -1182,7 +1182,7 @@
     "inStock": true
   },
   {
-    "id": "oferta-20261207-67",
+    "id": "oferta-20261214-52",
     "code": "pepas-toconato-con-chips-x-400-g",
     "codes": [
       "pepas-toconato-con-chips-x-400-g"
@@ -1196,7 +1196,7 @@
     "inStock": true
   },
   {
-    "id": "oferta-20261207-68",
+    "id": "oferta-20261214-53",
     "code": "toconato-pepas",
     "codes": [
       "toconato-pepas"
@@ -1214,14 +1214,14 @@
         "code": "toconato-pepas",
         "price": 660,
         "presentation": "Paquete 200 g",
-        "image": BASE_DIR + "53.jpg"
+        "image": BASE_DIR + "variants/53-1.jpg"
       },
       {
         "name": "Pepas x 400 g (Caja x 12 un · C/U $1.140)",
         "code": "toconato-pepas",
         "price": 13680,
         "presentation": "Caja x 12 un",
-        "image": BASE_DIR + "53.jpg"
+        "image": BASE_DIR + "variants/53-2.jpg"
       }
     ]
   },
@@ -1244,28 +1244,28 @@
         "code": "billiken-gongys-x-28-g",
         "price": 405,
         "presentation": "Unidad 28 g",
-        "image": BASE_DIR + "54.jpg"
+        "image": BASE_DIR + "variants/54-1.jpg"
       },
       {
         "name": "Nubecitas x 28 g",
         "code": "billiken-gongys-x-28-g",
         "price": 405,
         "presentation": "Unidad 28 g",
-        "image": BASE_DIR + "54.jpg"
+        "image": BASE_DIR + "variants/54-2.jpg"
       },
       {
         "name": "Clásico x 28 g",
         "code": "billiken-gongys-x-28-g",
         "price": 405,
         "presentation": "Unidad 28 g",
-        "image": BASE_DIR + "54.jpg"
+        "image": BASE_DIR + "variants/54-3.jpg"
       },
       {
         "name": "Corazón x 28 g",
         "code": "billiken-gongys-x-28-g",
         "price": 405,
         "presentation": "Unidad 28 g",
-        "image": BASE_DIR + "54.jpg"
+        "image": BASE_DIR + "variants/54-4.jpg"
       }
     ]
   },
@@ -1303,14 +1303,14 @@
         "code": "billiken-masticables-x-600-g",
         "price": 5040,
         "presentation": "Bolsa 600 g",
-        "image": BASE_DIR + "56.jpg"
+        "image": BASE_DIR + "variants/56-1.jpg"
       },
       {
         "name": "Yogur x 600 g",
         "code": "billiken-masticables-x-600-g",
         "price": 5040,
         "presentation": "Bolsa 600 g",
-        "image": BASE_DIR + "56.jpg"
+        "image": BASE_DIR + "variants/56-2.jpg"
       }
     ]
   },
@@ -1333,40 +1333,40 @@
         "code": "drf-pastillas-x-12-un",
         "price": 3900,
         "presentation": "Pack x 12 un",
-        "image": BASE_DIR + "57.jpg"
+        "image": BASE_DIR + "variants/57-1.jpg"
       },
       {
         "name": "Naranja x 12 un",
         "code": "drf-pastillas-x-12-un",
         "price": 3900,
         "presentation": "Pack x 12 un",
-        "image": BASE_DIR + "57.jpg"
+        "image": BASE_DIR + "variants/57-2.jpg"
       },
       {
         "name": "Limón x 12 un",
         "code": "drf-pastillas-x-12-un",
         "price": 3900,
         "presentation": "Pack x 12 un",
-        "image": BASE_DIR + "57.jpg"
+        "image": BASE_DIR + "variants/57-3.jpg"
       },
       {
         "name": "Anís x 12 un",
         "code": "drf-pastillas-x-12-un",
         "price": 3900,
         "presentation": "Pack x 12 un",
-        "image": BASE_DIR + "57.jpg"
+        "image": BASE_DIR + "variants/57-4.jpg"
       },
       {
         "name": "Mentol x 12 un",
         "code": "drf-pastillas-x-12-un",
         "price": 3900,
         "presentation": "Pack x 12 un",
-        "image": BASE_DIR + "57.jpg"
+        "image": BASE_DIR + "variants/57-5.jpg"
       }
     ]
   },
   {
-    "id": "oferta-20261207-35",
+    "id": "oferta-20261214-58",
     "code": "caramelos-masticables-billiken-x-700-g",
     "codes": [
       "caramelos-masticables-billiken-x-700-g"
@@ -1384,19 +1384,19 @@
         "code": "caramelos-masticables-billiken-x-700-g",
         "price": 5900,
         "presentation": "Bolsa 700 g",
-        "image": BASE_DIR + "58.jpg"
+        "image": BASE_DIR + "variants/58-1.jpg"
       },
       {
         "name": "Bull Dog Masticable x 700 g",
         "code": "caramelos-masticables-billiken-x-700-g",
         "price": 5900,
         "presentation": "Bolsa 700 g",
-        "image": BASE_DIR + "58.jpg"
+        "image": BASE_DIR + "variants/58-2.jpg"
       }
     ]
   },
   {
-    "id": "oferta-20261207-40",
+    "id": "oferta-20261214-59",
     "code": "billiken-rollo-surtido-x-12-un",
     "codes": [
       "billiken-rollo-surtido-x-12-un"
@@ -1428,35 +1428,35 @@
         "code": "yummy-gomitas-x-12-un",
         "price": 5640,
         "presentation": "Pack x 12 un",
-        "image": BASE_DIR + "60.jpg"
+        "image": BASE_DIR + "variants/60-1.jpg"
       },
       {
         "name": "Pececitos x 12 un",
         "code": "yummy-gomitas-x-12-un",
         "price": 5640,
         "presentation": "Pack x 12 un",
-        "image": BASE_DIR + "60.jpg"
+        "image": BASE_DIR + "variants/60-2.jpg"
       },
       {
         "name": "Animalitos x 12 un",
         "code": "yummy-gomitas-x-12-un",
         "price": 5640,
         "presentation": "Pack x 12 un",
-        "image": BASE_DIR + "60.jpg"
+        "image": BASE_DIR + "variants/60-3.jpg"
       },
       {
         "name": "Ositos Clásicos x 12 un",
         "code": "yummy-gomitas-x-12-un",
         "price": 5640,
         "presentation": "Pack x 12 un",
-        "image": BASE_DIR + "60.jpg"
+        "image": BASE_DIR + "variants/60-4.jpg"
       },
       {
         "name": "Dinos x 12 un",
         "code": "yummy-gomitas-x-12-un",
         "price": 5640,
         "presentation": "Pack x 12 un",
-        "image": BASE_DIR + "60.jpg"
+        "image": BASE_DIR + "variants/60-5.jpg"
       }
     ]
   },
@@ -1479,28 +1479,28 @@
         "code": "la-pinata-gomas-x-700-g",
         "price": 5900,
         "presentation": "Bolsa 700 g",
-        "image": BASE_DIR + "61.jpg"
+        "image": BASE_DIR + "variants/61-1.jpg"
       },
       {
         "name": "Eucaliptus x 700 g",
         "code": "la-pinata-gomas-x-700-g",
         "price": 5900,
         "presentation": "Bolsa 700 g",
-        "image": BASE_DIR + "61.jpg"
+        "image": BASE_DIR + "variants/61-2.jpg"
       },
       {
         "name": "Redonditas x 700 g",
         "code": "la-pinata-gomas-x-700-g",
         "price": 5900,
         "presentation": "Bolsa 700 g",
-        "image": BASE_DIR + "61.jpg"
+        "image": BASE_DIR + "variants/61-3.jpg"
       },
       {
         "name": "Huesos x 700 g",
         "code": "la-pinata-gomas-x-700-g",
         "price": 5900,
         "presentation": "Bolsa 700 g",
-        "image": BASE_DIR + "61.jpg"
+        "image": BASE_DIR + "variants/61-4.jpg"
       }
     ]
   },
@@ -1523,19 +1523,19 @@
         "code": "nucita-x-48-un",
         "price": 5900,
         "presentation": "Caja x 48 un",
-        "image": BASE_DIR + "62.jpg"
+        "image": BASE_DIR + "variants/62-1.jpg"
       },
       {
         "name": "Frutilla x 48 un",
         "code": "nucita-x-48-un",
         "price": 5900,
         "presentation": "Caja x 48 un",
-        "image": BASE_DIR + "62.jpg"
+        "image": BASE_DIR + "variants/62-2.jpg"
       }
     ]
   },
   {
-    "id": "oferta-20261207-20",
+    "id": "oferta-20261214-63",
     "code": "fierita-chicle-relleno-recargado-x-50-un",
     "codes": [
       "fierita-chicle-relleno-recargado-x-50-un"
@@ -1553,14 +1553,14 @@
         "code": "fierita-chicle-relleno-recargado-x-50-un",
         "price": 3300,
         "presentation": "Caja x 50 un",
-        "image": BASE_DIR + "63.jpg"
+        "image": BASE_DIR + "variants/63-1.jpg"
       },
       {
         "name": "Tutti Frutti x 50 un",
         "code": "fierita-chicle-relleno-recargado-x-50-un",
         "price": 3300,
         "presentation": "Caja x 50 un",
-        "image": BASE_DIR + "63.jpg"
+        "image": BASE_DIR + "variants/63-2.jpg"
       }
     ]
   }
