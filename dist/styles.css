@@ -126,3 +126,9 @@
     animation: none;
   }
 }
+
+/* Fix variant modal layout so variant list uses available space without clipping items */
+.variant-modal[open]{display:flex;flex-direction:column;overflow:hidden}
+.variant-modal-head,.variant-product,.variant-note,.variant-footer{flex-shrink:0}
+.variant-list{flex:1 1 auto;min-height:0;max-height:none;overflow-y:auto;align-content:start;padding-top:2px;padding-bottom:6px}
+@media(max-width:650px){.variant-list{max-height:none}}

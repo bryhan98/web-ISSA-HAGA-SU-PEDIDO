@@ -155,6 +155,7 @@ function createOrderMeta(){
 function renderChips(){const cats=['Todos',...new Set(PRODUCTS.map(p=>p.category))];$('#categoryChips').innerHTML=cats.map(c=>`<button class="chip ${c===activeCategory?'active':''}" data-category="${escapeHTML(c)}" type="button">${escapeHTML(c)}</button>`).join('')}
 function renderCatalogChips(){const cats=['Todos',...new Set(CATALOG_PRODUCTS.map(p=>p.category))];$('#catalogCategoryChips').innerHTML=cats.map(c=>`<button class="chip ${c===activeCatalogCategory?'active':''}" data-catalog-category="${escapeHTML(c)}" type="button">${escapeHTML(c)}</button>`).join('')}
 function coverGalleryItems(p){
+  if(!p.catalog)return null;
   if(p.coverImages?.length)return p.coverImages;
   if(p.variants?.length>1){
     const items=p.variants.map(v=>({src:v.image||p.image,label:v.name,imageCrop:v.imageCrop||v.crop}));
@@ -247,7 +248,7 @@ function openVariantPicker(id){
   $('#variantProductName').textContent=p.name;$('#variantCode').textContent=`${p.variants.length} VARIEDADES · ${availableVariantCount} DISPONIBLES`;$('#variantProductUnit').textContent=`${p.unit} · Las agotadas aparecen marcadas como “Sin stock”.`;$('#variantImage').src=safeUrl(p.image);$('#variantImage').alt=p.name;$('#variantNote').value=cleanText(item.note,500);
   $('#variantList').innerHTML=p.variants.map((v,index)=>{const unavailable=variantIsUnavailable(p,v),details=[v.presentation,v.price?formatMoney(v.price):'Precio a confirmar'].filter(Boolean).join(' · '),quantity=unavailable?0:safeQty(item.variants?.[v.name],0);return `<div class="variant-row ${unavailable?'is-sold-out':''}" data-variant-index="${index}"${unavailable?' aria-disabled="true"':''}>${variantImageMarkup(p,v)}<div class="variant-row-info"><strong>${escapeHTML(v.name)}</strong><div class="variant-row-detail">${v.code?`<span class="variant-code">Cód. ${escapeHTML(v.code)}</span>`:''}<small>${escapeHTML(details)}</small>${unavailable?'<b class="variant-stock-status">Sin stock</b>':''}</div></div><div class="variant-stepper"><button data-variant-minus type="button" aria-label="Restar"${unavailable?' disabled':''}>−</button><input type="number" min="0" max="999" value="${quantity}" inputmode="numeric" aria-label="Cantidad de ${escapeHTML(v.name)}"${unavailable?' disabled':''}><button data-variant-plus type="button" aria-label="Sumar"${unavailable?' disabled':''}>+</button></div></div>`}).join('');
   $('#saveVariants').disabled=availableVariantCount===0;$('#saveVariants').innerHTML=availableVariantCount?'Guardar en mi pedido <span>→</span>':'Sin stock';
-  updateVariantTotal();$('#variantModal').showModal();
+  updateVariantTotal();$('#variantModal').showModal();$('#variantList').scrollTop=0;
 }
 function saveVariantSelection(){
   const p=productById(activeVariantId);if(!p)return;const variants={};let qty=0;
