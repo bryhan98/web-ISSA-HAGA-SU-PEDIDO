@@ -55,8 +55,8 @@ const CATALOG_SECTIONS = [
   {name:'Galletitas y panificados',ids:['catalog-amor-galletitas','catalog-bon-mase-pionono','catalog-chocolinas','catalog-merengadas','catalog-glins-frutilla','catalog-mafalda-mini-bizcochos','catalog-lia-surtido','catalog-pdf-96352','catalog-terepin-pepas','catalog-toconato-pepas','catalog-tosti','catalog-trio-galletitas','catalog-turimar',...BATCH24_CATALOG_PRODUCTS.filter(p=>p.category==='Galletitas y panificados').map(p=>p.id),...BATCH25_CATALOG_PRODUCTS.filter(p=>p.category==='Galletitas y panificados').map(p=>p.id),...BATCH26_CATALOG_PRODUCTS.filter(p=>p.category==='Galletitas y panificados').map(p=>p.id),...BATCH27_CATALOG_PRODUCTS.filter(p=>p.category==='Galletitas y panificados').map(p=>p.id)]},
   {name:'Obleas, turrones y bocaditos',ids:['catalog-cubanitos-oblita','catalog-fantoche-oblea-big','catalog-oblea-bonobon','catalog-oblita-obleas','catalog-oblita-oblibon','catalog-turron-oblita','catalog-zupay-obleas']},
   {name:'Alfajores',ids:[...BATCH1_CATALOG_PRODUCTS.filter(p=>p.category==='Alfajores').map(p=>p.id),...BATCH24_CATALOG_PRODUCTS.filter(p=>p.category==='Alfajores').map(p=>p.id),...BATCH25_CATALOG_PRODUCTS.filter(p=>p.category==='Alfajores').map(p=>p.id),...BATCH26_CATALOG_PRODUCTS.filter(p=>p.category==='Alfajores').map(p=>p.id),...BATCH27_CATALOG_PRODUCTS.filter(p=>p.category==='Alfajores').map(p=>p.id)]},
-  {name:'Jugos y bebidas',ids:['catalog-baggio-200','catalog-rinde-dos','catalog-tang']},
-  {name:'Café, té y yerba',ids:['catalog-dolca-50','catalog-te-taragui','catalog-yerba-don-arregui','catalog-yerba-insignia','catalog-yerba-mananita','catalog-yerba-taragui','catalog-yerba-union','catalog-yerba-verdeflor-manzanilla']},
+  {name:'Jugos y bebidas',ids:['catalog-baggio-200','catalog-clight-jugos','catalog-rinde-dos','catalog-tang']},
+  {name:'Café, té y yerba',ids:['catalog-dolca-50','catalog-te-taragui','catalog-yerba-don-arregui','catalog-yerba-insignia','catalog-yerba-la-tranquera','catalog-yerba-mananita','catalog-yerba-taragui','catalog-yerba-union','catalog-yerba-verdeflor-manzanilla']},
   ...['Cereales y galletitas','Golosinas y chocolates','Almacén','Limpieza y hogar','Cuidado personal'].map(name=>({name,ids:SUPPLIER_CATALOG_PRODUCTS.filter(p=>p.category===name).map(p=>p.id)}))
 ];
 const CATALOG_SECTION_BY_ID=Object.fromEntries(CATALOG_SECTIONS.flatMap(section=>section.ids.map(id=>[id,section.name])));
@@ -213,7 +213,9 @@ function renderCatalogProducts(){
   const codeCount=items.reduce((sum,p)=>sum+(p.skuCount||1),0);
   $('#catalogResultsCount').textContent=`${codeCount} ${codeCount===1?'producto disponible':'productos disponibles'} en ${items.length} ${items.length===1?'ficha':'fichas'}`;
   $('#clearCatalogSearch').hidden=!term&&activeCatalogCategory==='Todos';$('#catalogEmptyState').hidden=items.length>0;
-  const visibleSections=CATALOG_SECTIONS.map(section=>section.name).filter(name=>activeCatalogCategory==='Todos'||name===activeCatalogCategory);
+  const knownSections=CATALOG_SECTIONS.map(section=>section.name);
+  const extraSections=[...new Set(CATALOG_PRODUCTS.map(p=>p.category))].filter(c=>!knownSections.includes(c));
+  const visibleSections=[...knownSections,...extraSections].filter(name=>activeCatalogCategory==='Todos'||name===activeCatalogCategory);
   $('#catalogProductGrid').innerHTML=visibleSections.map(section=>{
     const sectionItems=items.filter(p=>p.category===section);
     if(!sectionItems.length)return '';
