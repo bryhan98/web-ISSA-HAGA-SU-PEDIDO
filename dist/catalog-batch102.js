@@ -88,6 +88,22 @@
     delete croack.coverImages;
   }
 
+  // Corregir imágenes y limpiar coverImages viejas en Nucita Bicolor (160) y Nucita Frutilla (0200)
+  const nucitaBicolor = allProducts.find(p => p.id === "catalog-pdf-160" || p.code === "160");
+  if (nucitaBicolor) {
+    nucitaBicolor.name = "Nucita Bicolor";
+    nucitaBicolor.unit = "Display x 48 unidades";
+    nucitaBicolor.image = "assets/catalog/variants/nucita-bicolor-corregida-20261013.png";
+    delete nucitaBicolor.coverImages;
+  }
+  const nucitaFrutilla = allProducts.find(p => p.id === "catalog-pdf-0200" || p.code === "0200");
+  if (nucitaFrutilla) {
+    nucitaFrutilla.name = "Nucita Frutilla";
+    nucitaFrutilla.unit = "Display x 48 unidades";
+    nucitaFrutilla.image = "assets/catalog/variants/nucita-frutilla-corregida-20261013.png";
+    delete nucitaFrutilla.coverImages;
+  }
+
   // Aplicar precios y stock actualizados a todos los batches (1..100 + 102)
   for (const list of [...allBatches, batch102]) {
     for (const p of list) {
