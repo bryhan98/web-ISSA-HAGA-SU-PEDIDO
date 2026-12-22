@@ -95,6 +95,13 @@
     delete providencia.coverImages;
   }
 
+  // Corregir foto de Budín Fantasía Nevares (0386) que tenía la foto de Budín Pozo Vainilla
+  const budinNevares0386 = allProducts.find(p => p.id === "catalog-pdf-0386" || p.code === "0386");
+  if (budinNevares0386) {
+    budinNevares0386.image = "assets/catalog/budin-fantasia-nevares.webp";
+    delete budinNevares0386.coverImages;
+  }
+
   // Corregir imágenes y limpiar coverImages viejas en Nucita Bicolor (160) y Nucita Frutilla (0200)
   const nucitaBicolor = allProducts.find(p => p.id === "catalog-pdf-160" || p.code === "160");
   if (nucitaBicolor) {
